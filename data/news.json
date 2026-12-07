@@ -1,14 +1,160 @@
 {
-  "updated_at": "2026-12-06T19:03:09.095079+00:00",
+  "updated_at": "2026-12-07T01:23:59.217105+00:00",
   "count": 500,
   "items": [
     {
+      "id": "qiita-8223a1fa41",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Kotlinで円周率を計算してみよう",
+      "url": "https://qiita.com/tmyt/items/fa0f9e5fedd85321c0a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "tmyt",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-07T09:37:23+09:00"
+    },
+    {
+      "id": "hn-50789171",
+      "source": "hn",
+      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+      "url": "http://fyne.io/blog/2026/12/06/fyshos-0.1/",
+      "score": 8,
+      "comments": 11,
+      "author": "andydotxyz",
+      "tags": [],
+      "date": "2026-12-06T23:51:36+00:00"
+    },
+    {
+      "id": "hn-50789142",
+      "source": "hn",
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "score": 55,
+      "comments": 11,
+      "author": "tyre",
+      "tags": [],
+      "date": "2026-12-06T23:45:32+00:00"
+    },
+    {
+      "id": "hn-50788870",
+      "source": "hn",
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "url": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140",
+      "score": 55,
+      "comments": 20,
+      "author": "gnabgib",
+      "tags": [],
+      "date": "2026-12-06T23:06:06+00:00"
+    },
+    {
+      "id": "hn-50788834",
+      "source": "hn",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "score": 12,
+      "comments": 0,
+      "author": "gnabgib",
+      "tags": [],
+      "date": "2026-12-06T22:59:51+00:00"
+    },
+    {
+      "id": "hn-50788769",
+      "source": "hn",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "score": 109,
+      "comments": 30,
+      "author": "bennydog224",
+      "tags": [],
+      "date": "2026-12-06T22:53:09+00:00"
+    },
+    {
+      "id": "hn-50788570",
+      "source": "hn",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "score": 95,
+      "comments": 31,
+      "author": "MrBuddyCasino",
+      "tags": [],
+      "date": "2026-12-06T22:32:45+00:00"
+    },
+    {
+      "id": "hn-50788058",
+      "source": "hn",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "score": 71,
+      "comments": 7,
+      "author": "stingrae",
+      "tags": [],
+      "date": "2026-12-06T21:36:50+00:00"
+    },
+    {
+      "id": "hn-50788025",
+      "source": "hn",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "score": 84,
+      "comments": 18,
+      "author": "mateusz6768",
+      "tags": [],
+      "date": "2026-12-06T21:33:36+00:00",
+      "severity": "critical"
+    },
+    {
+      "id": "hn-50787980",
+      "source": "hn",
+      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+      "score": 20,
+      "comments": 4,
+      "author": "tcmichals",
+      "tags": [],
+      "date": "2026-12-06T21:29:40+00:00"
+    },
+    {
+      "id": "hn-50787397",
+      "source": "hn",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 89,
+      "comments": 76,
+      "author": "m-hodges",
+      "tags": [],
+      "date": "2026-12-06T20:29:13+00:00"
+    },
+    {
+      "id": "hn-50787332",
+      "source": "hn",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "score": 427,
+      "comments": 250,
+      "author": "cdrnsf",
+      "tags": [],
+      "date": "2026-12-06T20:21:36+00:00"
+    },
+    {
+      "id": "hn-50787125",
+      "source": "hn",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "score": 67,
+      "comments": 12,
+      "author": "konnora",
+      "tags": [],
+      "date": "2026-12-06T20:02:17+00:00"
+    },
+    {
       "id": "hn-50786310",
       "source": "hn",
-      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "title": "Robotic dog designed to scare off bears",
       "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-      "score": 4,
-      "comments": 1,
+      "score": 38,
+      "comments": 45,
       "author": "mushstory",
       "tags": [],
       "date": "2026-12-06T18:38:33+00:00"
@@ -18,8 +164,8 @@
       "source": "hn",
       "title": "How fast can you break an elliptic curve?",
       "url": "https://ecdlp.live/",
-      "score": 65,
-      "comments": 14,
+      "score": 220,
+      "comments": 64,
       "author": "grittygrease",
       "tags": [],
       "date": "2026-12-06T17:44:04+00:00"
@@ -62,8 +208,8 @@
       "source": "hn",
       "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
       "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
-      "score": 34,
-      "comments": 20,
+      "score": 93,
+      "comments": 67,
       "author": "issei",
       "tags": [],
       "date": "2026-12-06T16:38:31+00:00"
@@ -95,8 +241,8 @@
       "source": "hn",
       "title": "Cracking the cryptogram in a Zürich law firm's window",
       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 179,
-      "comments": 27,
+      "score": 418,
+      "comments": 68,
       "author": "thetrustworthy",
       "tags": [],
       "date": "2026-12-06T16:20:37+00:00"
@@ -104,10 +250,10 @@
     {
       "id": "hn-50784883",
       "source": "hn",
-      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "title": "Making open-source models reliable research assistants for mathematicians",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 517,
-      "comments": 168,
+      "score": 766,
+      "comments": 287,
       "author": "iamjs",
       "tags": [],
       "date": "2026-12-06T16:04:41+00:00",
@@ -129,8 +275,8 @@
       "source": "hn",
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
       "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-      "score": 117,
-      "comments": 56,
+      "score": 254,
+      "comments": 171,
       "author": "martin_hansen",
       "tags": [],
       "date": "2026-12-06T14:28:54+00:00"
@@ -138,10 +284,10 @@
     {
       "id": "hn-50783703",
       "source": "hn",
-      "title": "LLM UI Smells and How to Avoid Them",
+      "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 388,
-      "comments": 174,
+      "score": 717,
+      "comments": 280,
       "author": "supermatt",
       "tags": [],
       "date": "2026-12-06T13:36:11+00:00"
@@ -169,6 +315,45 @@
       "date": "2026-12-06T12:32:50+00:00"
     },
     {
+      "id": "qiita-e8decb0c65",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
+      "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "shahin0809",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T20:08:12+09:00"
+    },
+    {
+      "id": "qiita-35634d024b",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
+      "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "songchong",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T18:27:14+09:00"
+    },
+    {
+      "id": "qiita-931052dda0",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・消去リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
+      "url": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "songchong",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T18:17:21+09:00"
+    },
+    {
       "id": "hn-50781892",
       "source": "hn",
       "title": "Intel confirms Hyper-Threading flaw in several CPUs",
@@ -193,6 +378,19 @@
       "date": "2026-12-06T16:42:58+09:00"
     },
     {
+      "id": "qiita-05b57e40f8",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
+      "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "yuyanz",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T16:42:46+09:00"
+    },
+    {
       "id": "hn-50781605",
       "source": "hn",
       "title": "Minisign 2 Is Here",
@@ -202,6 +400,19 @@
       "author": "chmaynard",
       "tags": [],
       "date": "2026-12-06T06:49:14+00:00"
+    },
+    {
+      "id": "qiita-af036f87d9",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "e2eのexplore機能を使い、工夫してみた〜AIエージェント時代のE2E自動テストフレームワーク〜",
+      "url": "https://qiita.com/55ymzn/items/be957cc224cb50df84a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "55ymzn",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T15:13:19+09:00"
     },
     {
       "id": "hn-50781441",
@@ -262,6 +473,19 @@
       "author": "gmays",
       "tags": [],
       "date": "2026-12-06T04:03:56+00:00"
+    },
+    {
+      "id": "qiita-eb88978f15",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【DuckDB】推しが全国区になったので、私のユースケースを元に布教したい",
+      "url": "https://qiita.com/ryu-ki/items/97f03634e128345a23c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "ryu-ki",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T11:36:29+09:00"
     },
     {
       "id": "hn-50780294",
@@ -339,8 +563,8 @@
       "source": "hn",
       "title": "The bitter lesson for agent memory",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 346,
-      "comments": 113,
+      "score": 564,
+      "comments": 177,
       "author": "tosh",
       "tags": [],
       "date": "2026-12-06T00:06:28+00:00"
@@ -369,6 +593,19 @@
       ],
       "date": "2026-12-06T08:58:10+09:00",
       "severity": "high"
+    },
+    {
+      "id": "qiita-6cfbb693ba",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【15選】こんなGitはやだ、引き継ぎで出会ったら白目をむくやつ",
+      "url": "https://qiita.com/sapi_kawahara/items/f51d16b001651ccdbdbf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "sapi_kawahara",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T08:37:05+09:00"
     },
     {
       "id": "hn-50779126",
@@ -443,6 +680,19 @@
       "date": "2026-12-06T07:07:50+09:00"
     },
     {
+      "id": "qiita-9956333f15",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Power BI Desktop for Appsを試してみた",
+      "url": "https://qiita.com/tsukapon/items/b03880f392c4d84d37d7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "tsukapon",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T07:07:13+09:00"
+    },
+    {
       "id": "qiita-1895645aa5",
       "source": "zennqiita",
       "sub_source": "Qiita",
@@ -467,6 +717,19 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:03:59+09:00"
+    },
+    {
+      "id": "qiita-eb0b056734",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "\"あの人が辞める前に\" - Webex 会話丸ごと アーカイブツール (+自分用拡張)",
+      "url": "https://qiita.com/kikuta2055/items/28a28c08bff2e4498390?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "kikuta2055",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T07:03:53+09:00"
     },
     {
       "id": "hn-50778105",
@@ -657,19 +920,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T00:28:37+09:00"
-    },
-    {
-      "id": "qiita-8223a1fa41",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Kotlinで円周率を計算してみよう",
-      "url": "https://qiita.com/tmyt/items/fa0f9e5fedd85321c0a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tmyt",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T00:00:36+09:00"
     },
     {
       "id": "hn-50773867",
@@ -1417,6 +1667,17 @@
       "author": "kls0e",
       "tags": [],
       "date": "2026-12-04T15:44:29+00:00"
+    },
+    {
+      "id": "hn-50762109",
+      "source": "hn",
+      "title": "Chrome's P-256 CA distrust is about the intermediate's key, not your site key",
+      "url": "https://cybersecuritynewsreport.com/2026-12-04-chrome-p256-ca-key-distrust-march-2027-check-your-chain.html",
+      "score": 32,
+      "comments": 8,
+      "author": "titusblair",
+      "tags": [],
+      "date": "2026-12-04T15:26:58+00:00"
     },
     {
       "id": "hn-50761885",
@@ -2479,6 +2740,17 @@
       "date": "2026-12-02T21:52:43+00:00"
     },
     {
+      "id": "hn-50736518",
+      "source": "hn",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "score": 55,
+      "comments": 4,
+      "author": "E-Reverance",
+      "tags": [],
+      "date": "2026-12-02T21:29:11+00:00"
+    },
+    {
       "id": "hn-50736464",
       "source": "hn",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
@@ -3358,10 +3630,10 @@
     {
       "id": "hn-50716851",
       "source": "hn",
-      "title": "I Randomly Started Caring About Coconut Water",
+      "title": "I randomly started caring about coconut water",
       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "score": 74,
-      "comments": 36,
+      "score": 308,
+      "comments": 202,
       "author": "mcbobgorge",
       "tags": [],
       "date": "2026-12-01T16:14:11+00:00"
@@ -3371,8 +3643,8 @@
       "source": "hn",
       "title": "How Hot Are Mitochondria?",
       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
-      "score": 221,
-      "comments": 74,
+      "score": 301,
+      "comments": 115,
       "author": "mleighton",
       "tags": [],
       "date": "2026-12-01T15:58:51+00:00"
@@ -5057,265 +5329,6 @@
       "date": "2026-11-29T01:10:45+00:00"
     },
     {
-      "id": "hn-50683565",
-      "source": "hn",
-      "title": "Lua as a Query Language",
-      "url": "https://remy.wang/blog/lua-ql.html",
-      "score": 67,
-      "comments": 17,
-      "author": "remywang",
-      "tags": [],
-      "date": "2026-11-29T00:09:06+00:00"
-    },
-    {
-      "id": "qiita-88f2d66c29",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Elasticsearchの権限変更が検索に反映されない事故を防ぐ ACL同期の実装",
-      "url": "https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "takumi_engineer",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-29T09:00:22+09:00"
-    },
-    {
-      "id": "qiita-caac1e991f",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "GASエディタに Gemini が来ない。聞いたら、とっくに来てた ── 爆速生成を GASクイックで資産化する話",
-      "url": "https://qiita.com/shu15511551/items/a71b5715cacb83fa055c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "shu15511551",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-29T08:53:07+09:00"
-    },
-    {
-      "id": "hn-50682897",
-      "source": "hn",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "url": "https://github.com/Zabaca/peat",
-      "score": 18,
-      "comments": 4,
-      "author": "uptownhr",
-      "tags": [],
-      "date": "2026-11-28T22:39:20+00:00"
-    },
-    {
-      "id": "hn-50682862",
-      "source": "hn",
-      "title": "Leaked Rosstat data reveals 500k Russian war dead",
-      "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
-      "score": 80,
-      "comments": 47,
-      "author": "layer8",
-      "tags": [],
-      "date": "2026-11-28T22:36:06+00:00"
-    },
-    {
-      "id": "hn-50682659",
-      "source": "hn",
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 300,
-      "comments": 131,
-      "author": "p2detar",
-      "tags": [],
-      "date": "2026-11-28T22:12:15+00:00"
-    },
-    {
-      "id": "qiita-2cbb2fb5c7",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Codex の対話画面に貼った API キーは ~/.codex/history.jsonl に平文で残る：codex delete 後も残り、history.persistence=none なら history.jsonl は作られなかった（Codex CLI 0.172.0で確認）",
-      "url": "https://qiita.com/supportapp3/items/55f1db682b80365426ea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "supportapp3",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-29T07:02:44+09:00"
-    },
-    {
-      "id": "hn-50682432",
-      "source": "hn",
-      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-      "url": "https://trost.co/venndetta/",
-      "score": 24,
-      "comments": 16,
-      "author": "matthewtoast",
-      "tags": [],
-      "date": "2026-11-28T21:47:13+00:00"
-    },
-    {
-      "id": "hn-50682381",
-      "source": "hn",
-      "title": "The importance of understanding what the fuck is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "score": 352,
-      "comments": 202,
-      "author": "notfried",
-      "tags": [],
-      "date": "2026-11-28T21:41:36+00:00"
-    },
-    {
-      "id": "hn-50682132",
-      "source": "hn",
-      "title": "Show HN: Archive95, an independent archive of the early web",
-      "url": "https://archive95.net/",
-      "score": 102,
-      "comments": 14,
-      "author": "WumboSpasm",
-      "tags": [],
-      "date": "2026-11-28T21:17:51+00:00"
-    },
-    {
-      "id": "hn-50681949",
-      "source": "hn",
-      "title": "Zen of Palm (2003) [pdf]",
-      "url": "https://aresluna.org/ui-style-guides/Palm%20OS/Zen%20of%20Palm%20(2003).pdf",
-      "score": 53,
-      "comments": 9,
-      "author": "firloop",
-      "tags": [],
-      "date": "2026-11-28T20:57:03+00:00"
-    },
-    {
-      "id": "hn-50681878",
-      "source": "hn",
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-      "score": 30,
-      "comments": 17,
-      "author": "simonebrunozzi",
-      "tags": [],
-      "date": "2026-11-28T20:47:38+00:00"
-    },
-    {
-      "id": "hn-50681616",
-      "source": "hn",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "score": 532,
-      "comments": 158,
-      "author": "eiiot",
-      "tags": [],
-      "date": "2026-11-28T20:19:37+00:00"
-    },
-    {
-      "id": "hn-50681509",
-      "source": "hn",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 532,
-      "comments": 287,
-      "author": "tombakerbuilds",
-      "tags": [],
-      "date": "2026-11-28T20:07:37+00:00"
-    },
-    {
-      "id": "hn-50681474",
-      "source": "hn",
-      "title": "Language Modeling Is Compression [pdf]",
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "score": 62,
-      "comments": 15,
-      "author": "gmays",
-      "tags": [],
-      "date": "2026-11-28T20:03:12+00:00"
-    },
-    {
-      "id": "hn-50680841",
-      "source": "hn",
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "score": 245,
-      "comments": 153,
-      "author": "firloop",
-      "tags": [],
-      "date": "2026-11-28T18:57:47+00:00"
-    },
-    {
-      "id": "hn-50680411",
-      "source": "hn",
-      "title": "Show HN: Pippin – Message your agents from any device",
-      "url": "https://pippin.chat",
-      "score": 16,
-      "comments": 10,
-      "author": "cwbuilds",
-      "tags": [],
-      "date": "2026-11-28T18:17:58+00:00"
-    },
-    {
-      "id": "hn-50680175",
-      "source": "hn",
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "score": 193,
-      "comments": 122,
-      "author": "dboreham",
-      "tags": [],
-      "date": "2026-11-28T17:53:53+00:00"
-    },
-    {
-      "id": "hn-50680168",
-      "source": "hn",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "score": 161,
-      "comments": 23,
-      "author": "floitsch",
-      "tags": [],
-      "date": "2026-11-28T17:53:02+00:00"
-    },
-    {
-      "id": "hn-50680129",
-      "source": "hn",
-      "title": "Patrick Collison you are WRONG about street furniture!!!",
-      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-      "score": 41,
-      "comments": 25,
-      "author": "BenPace",
-      "tags": [],
-      "date": "2026-11-28T17:49:13+00:00"
-    },
-    {
-      "id": "hn-50680085",
-      "source": "hn",
-      "title": "The race is not inevitable",
-      "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
-      "score": 63,
-      "comments": 18,
-      "author": "hashbig",
-      "tags": [],
-      "date": "2026-11-28T17:45:23+00:00"
-    },
-    {
-      "id": "hn-50679708",
-      "source": "hn",
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "score": 238,
-      "comments": 91,
-      "author": "jvanderbot",
-      "tags": [],
-      "date": "2026-11-28T17:12:25+00:00"
-    },
-    {
-      "id": "hn-50679698",
-      "source": "hn",
-      "title": "1984 Hosting services are currently being brought back online",
-      "url": "https://1984.hosting/",
-      "score": 10,
-      "comments": 3,
-      "author": "Bender",
-      "tags": [],
-      "date": "2026-11-28T17:11:34+00:00"
-    },
-    {
       "id": "ctf-5136889",
       "source": "project",
       "proj_category": "CTF",
@@ -5498,6 +5511,32 @@
       "date": "2023-05-23T17:06:23Z"
     },
     {
+      "id": "zenn-b66e333435",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "AWS Context をマネジメントコンソールでひと通り触ってみた",
+      "url": "https://zenn.dev/aws_japan/articles/f150a96c913d8a",
+      "score": null,
+      "author": "Takayuki Ikeda",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 09:02:48 GMT"
+    },
+    {
+      "id": "zenn-361a16f107",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり",
+      "url": "https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3",
+      "score": null,
+      "author": "Yacht",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 03:00:06 GMT"
+    },
+    {
       "id": "zenn-21de046e0e",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5613,19 +5652,6 @@
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 23:00:06 GMT"
-    },
-    {
-      "id": "zenn-aedd35e0dc",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
-      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-      "score": null,
-      "author": "Tomoya Kitayama | AlpacaTech",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 22:15:26 GMT"
     },
     {
       "id": "zenn-806f2eb6c9",
@@ -5744,19 +5770,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT"
-    },
-    {
-      "id": "zenn-0e26a93db3",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
-      "score": null,
-      "author": "tsuemura",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 23:04:15 GMT"
     },
     {
       "id": "edb-26c47de06a",

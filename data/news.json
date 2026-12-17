@@ -1,14 +1,92 @@
 {
-  "updated_at": "2026-12-17T20:18:24.102786+00:00",
+  "updated_at": "2026-12-17T23:45:50.937837+00:00",
   "count": 500,
   "items": [
     {
+      "id": "hn-50944081",
+      "source": "hn",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "score": 17,
+      "comments": 4,
+      "author": "FedNazar",
+      "tags": [],
+      "date": "2026-12-17T22:46:15+00:00"
+    },
+    {
+      "id": "hn-50944080",
+      "source": "hn",
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "score": 84,
+      "comments": 26,
+      "author": "Philpax",
+      "tags": [],
+      "date": "2026-12-17T22:46:08+00:00"
+    },
+    {
+      "id": "hn-50944071",
+      "source": "hn",
+      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+      "url": "https://dotplane.ai/app",
+      "score": 6,
+      "comments": 0,
+      "author": "recp",
+      "tags": [],
+      "date": "2026-12-17T22:45:21+00:00"
+    },
+    {
+      "id": "hn-50943885",
+      "source": "hn",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "score": 16,
+      "comments": 1,
+      "author": "weidlingc",
+      "tags": [],
+      "date": "2026-12-17T22:30:17+00:00"
+    },
+    {
+      "id": "hn-50942629",
+      "source": "hn",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "score": 1,
+      "comments": 0,
+      "author": "siamakfrey",
+      "tags": [],
+      "date": "2026-12-17T21:00:10+00:00"
+    },
+    {
+      "id": "hn-50942394",
+      "source": "hn",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "score": 222,
+      "comments": 50,
+      "author": "mahmoudimus",
+      "tags": [],
+      "date": "2026-12-17T20:44:55+00:00",
+      "severity": "high"
+    },
+    {
+      "id": "hn-50942178",
+      "source": "hn",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "score": 92,
+      "comments": 11,
+      "author": "toomuchtodo",
+      "tags": [],
+      "date": "2026-12-17T20:30:57+00:00"
+    },
+    {
       "id": "hn-50940786",
       "source": "hn",
-      "title": "Mojo v1.3.0 Release",
+      "title": "Mojo v1.3.0",
       "url": "https://mojolang.org/releases/v1.3.0/",
-      "score": 32,
-      "comments": 8,
+      "score": 90,
+      "comments": 27,
       "author": "melodyogonna",
       "tags": [],
       "date": "2026-12-17T19:02:31+00:00"
@@ -18,8 +96,8 @@
       "source": "hn",
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 331,
-      "comments": 145,
+      "score": 824,
+      "comments": 223,
       "author": "terramex",
       "tags": [],
       "date": "2026-12-17T18:33:57+00:00"
@@ -29,8 +107,8 @@
       "source": "hn",
       "title": "1Password autofill leaked name, email and partial card numbers",
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "score": 116,
-      "comments": 67,
+      "score": 270,
+      "comments": 139,
       "author": "mkmk",
       "tags": [],
       "date": "2026-12-17T17:43:42+00:00"
@@ -51,8 +129,8 @@
       "source": "hn",
       "title": "Go 1.28 Release Candidate is released",
       "url": "https://go.dev/doc/go1.28",
-      "score": 92,
-      "comments": 47,
+      "score": 157,
+      "comments": 65,
       "author": "typical182",
       "tags": [],
       "date": "2026-12-17T17:08:18+00:00"
@@ -62,8 +140,8 @@
       "source": "hn",
       "title": "Claude Conjectures",
       "url": "https://www.anthropic.com/conjectures",
-      "score": 289,
-      "comments": 148,
+      "score": 435,
+      "comments": 246,
       "author": "acossta",
       "tags": [],
       "date": "2026-12-17T17:05:34+00:00"
@@ -117,8 +195,8 @@
       "source": "hn",
       "title": "Goodbye Electron: Native desktop and web on Rune",
       "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 643,
-      "comments": 341,
+      "score": 761,
+      "comments": 439,
       "author": "wondersky",
       "tags": [],
       "date": "2026-12-17T15:01:06+00:00"
@@ -136,6 +214,17 @@
       "severity": "medium"
     },
     {
+      "id": "hn-50936289",
+      "source": "hn",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "url": "https://openii.gs/",
+      "score": 42,
+      "comments": 13,
+      "author": "justanother",
+      "tags": [],
+      "date": "2026-12-17T14:31:16+00:00"
+    },
+    {
       "id": "hn-50936201",
       "source": "hn",
       "title": "JavaScript: Designing a Language in 10 Days",
@@ -151,8 +240,8 @@
       "source": "hn",
       "title": "Bill C-22's passage is a generational mistake",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 954,
-      "comments": 262,
+      "score": 1190,
+      "comments": 334,
       "author": "laurex",
       "tags": [],
       "date": "2026-12-17T14:24:52+00:00"
@@ -162,20 +251,31 @@
       "source": "hn",
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
       "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "score": 192,
-      "comments": 70,
+      "score": 214,
+      "comments": 85,
       "author": "petecooper",
       "tags": [],
       "date": "2026-12-17T14:22:02+00:00",
       "severity": "high"
     },
     {
+      "id": "hn-50935913",
+      "source": "hn",
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "score": 82,
+      "comments": 11,
+      "author": "npongratz",
+      "tags": [],
+      "date": "2026-12-17T14:05:39+00:00"
+    },
+    {
       "id": "hn-50934614",
       "source": "hn",
       "title": "UK House of Lords to be replaced with elected Senate",
       "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "score": 74,
-      "comments": 52,
+      "score": 220,
+      "comments": 228,
       "author": "hcaz",
       "tags": [],
       "date": "2026-12-17T12:12:01+00:00"
@@ -218,8 +318,8 @@
       "source": "hn",
       "title": "Unshredding the Epstein Files",
       "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "score": 71,
-      "comments": 13,
+      "score": 335,
+      "comments": 102,
       "author": "dvrp",
       "tags": [],
       "date": "2026-12-17T04:44:07+00:00"
@@ -291,8 +391,8 @@
       "source": "hn",
       "title": "Google Search now forcing login after 30 results",
       "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "score": 10,
-      "comments": 17,
+      "score": 312,
+      "comments": 178,
       "author": "ihuman",
       "tags": [],
       "date": "2026-12-17T00:17:40+00:00"
@@ -349,8 +449,8 @@
       "source": "hn",
       "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
       "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-      "score": 37,
-      "comments": 44,
+      "score": 88,
+      "comments": 84,
       "author": "develatio",
       "tags": [],
       "date": "2026-12-16T23:36:45+00:00"
@@ -538,11 +638,22 @@
       "source": "hn",
       "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
       "url": "https://hexagonmath.org/2612.03048v1",
-      "score": 17,
-      "comments": 2,
+      "score": 82,
+      "comments": 23,
       "author": "tptacek",
       "tags": [],
       "date": "2026-12-16T21:53:18+00:00"
+    },
+    {
+      "id": "hn-50926093",
+      "source": "hn",
+      "title": "Evolving a Coding Font for Astigmatism",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "score": 154,
+      "comments": 46,
+      "author": "evakhoury",
+      "tags": [],
+      "date": "2026-12-16T21:03:11+00:00"
     },
     {
       "id": "hn-50926021",
@@ -671,8 +782,8 @@
       "source": "hn",
       "title": "Internet Friends",
       "url": "https://xkcd.com/3338/",
-      "score": 898,
-      "comments": 195,
+      "score": 1603,
+      "comments": 322,
       "author": "bergie",
       "tags": [],
       "date": "2026-12-16T18:53:47+00:00"
@@ -5273,120 +5384,6 @@
       "author": "louwrentius",
       "tags": [],
       "date": "2026-12-09T17:17:53+00:00"
-    },
-    {
-      "id": "hn-50825254",
-      "source": "hn",
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "score": 296,
-      "comments": 95,
-      "author": "jbrunclik",
-      "tags": [],
-      "date": "2026-12-09T17:01:47+00:00"
-    },
-    {
-      "id": "qiita-8775b8a788",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "我々新卒エンジニアは何を伸ばせばいいのか",
-      "url": "https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "kokokoko0825",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T01:01:33+09:00"
-    },
-    {
-      "id": "hn-50823760",
-      "source": "hn",
-      "title": "The Oscillating Pendulum Is Bamboozling",
-      "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
-      "score": 32,
-      "comments": 4,
-      "author": "crescit_eundo",
-      "tags": [],
-      "date": "2026-12-09T15:27:15+00:00"
-    },
-    {
-      "id": "hn-50823377",
-      "source": "hn",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "score": 555,
-      "comments": 180,
-      "author": "goatley",
-      "tags": [],
-      "date": "2026-12-09T14:59:58+00:00"
-    },
-    {
-      "id": "hn-50823234",
-      "source": "hn",
-      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "url": "https://thanosapollo.org/posts/romacs-intro/",
-      "score": 163,
-      "comments": 77,
-      "author": "gjvc",
-      "tags": [],
-      "date": "2026-12-09T14:48:54+00:00"
-    },
-    {
-      "id": "hn-50822639",
-      "source": "hn",
-      "title": "SwiftCrossUI",
-      "url": "https://swiftcrossui.dev",
-      "score": 142,
-      "comments": 39,
-      "author": "frizlab",
-      "tags": [],
-      "date": "2026-12-09T13:57:57+00:00"
-    },
-    {
-      "id": "hn-50821821",
-      "source": "hn",
-      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
-      "url": "https://arxiv.org/abs/2612.13694",
-      "score": 123,
-      "comments": 104,
-      "author": "fbrusch",
-      "tags": [],
-      "date": "2026-12-09T12:34:13+00:00"
-    },
-    {
-      "id": "hn-50821619",
-      "source": "hn",
-      "title": "Generic drug names come from two women in Chicago (2019)",
-      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-      "score": 266,
-      "comments": 103,
-      "author": "mooreds",
-      "tags": [],
-      "date": "2026-12-09T12:09:04+00:00"
-    },
-    {
-      "id": "hn-50821077",
-      "source": "hn",
-      "title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
-      "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
-      "score": 13,
-      "comments": 1,
-      "author": "InfraScaler",
-      "tags": [],
-      "date": "2026-12-09T10:58:22+00:00"
-    },
-    {
-      "id": "qiita-b7fb00f339",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "『言語化のきっかけ』を言語化する",
-      "url": "https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "KURIeIGHT",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-09T19:04:33+09:00"
     },
     {
       "id": "ctf-5203425",

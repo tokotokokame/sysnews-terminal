@@ -1,7 +1,64 @@
 {
-  "updated_at": "2026-12-16T21:31:03.852679+00:00",
+  "updated_at": "2026-12-17T02:02:47.565768+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "hn-50928992",
+      "source": "hn",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "score": 11,
+      "comments": 0,
+      "author": "wondersky",
+      "tags": [],
+      "date": "2026-12-17T01:12:08+00:00",
+      "severity": "high"
+    },
+    {
+      "id": "hn-50928210",
+      "source": "hn",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "score": 83,
+      "comments": 18,
+      "author": "MarcScott",
+      "tags": [],
+      "date": "2026-12-17T00:04:32+00:00",
+      "severity": "high"
+    },
+    {
+      "id": "hn-50928004",
+      "source": "hn",
+      "title": "Canada's Bill C-22 has received royal assent",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+      "score": 45,
+      "comments": 8,
+      "author": "ejj28",
+      "tags": [],
+      "date": "2026-12-16T23:47:06+00:00"
+    },
+    {
+      "id": "hn-50927987",
+      "source": "hn",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "score": 34,
+      "comments": 3,
+      "author": "caminanteblanco",
+      "tags": [],
+      "date": "2026-12-16T23:45:36+00:00"
+    },
+    {
+      "id": "hn-50927560",
+      "source": "hn",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "score": 101,
+      "comments": 20,
+      "author": "pmandelstein",
+      "tags": [],
+      "date": "2026-12-16T23:02:25+00:00"
+    },
     {
       "id": "hn-50926021",
       "source": "hn",
@@ -18,8 +75,8 @@
       "source": "hn",
       "title": "Muse Ember 1.1",
       "url": "https://dev.meta.ai/models/muse-ember",
-      "score": 23,
-      "comments": 11,
+      "score": 124,
+      "comments": 51,
       "author": "nthypes",
       "tags": [],
       "date": "2026-12-16T20:31:53+00:00"
@@ -29,8 +86,8 @@
       "source": "hn",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "score": 99,
-      "comments": 35,
+      "score": 231,
+      "comments": 94,
       "author": "acossta",
       "tags": [],
       "date": "2026-12-16T20:07:25+00:00"
@@ -40,19 +97,31 @@
       "source": "hn",
       "title": "Own Your Phone Initiative",
       "url": "https://www.ownyourphone.org/",
-      "score": 219,
-      "comments": 50,
+      "score": 694,
+      "comments": 224,
       "author": "todsacerdoti",
       "tags": [],
       "date": "2026-12-16T19:58:25+00:00"
+    },
+    {
+      "id": "hn-50925121",
+      "source": "hn",
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "score": 114,
+      "comments": 74,
+      "author": "xd",
+      "tags": [],
+      "date": "2026-12-16T19:56:01+00:00",
+      "severity": "critical"
     },
     {
       "id": "hn-50925118",
       "source": "hn",
       "title": "Xorg-Server 26.1.0",
       "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "score": 48,
-      "comments": 5,
+      "score": 141,
+      "comments": 51,
       "author": "marmight",
       "tags": [],
       "date": "2026-12-16T19:55:58+00:00"
@@ -73,8 +142,8 @@
       "source": "hn",
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "score": 157,
-      "comments": 46,
+      "score": 330,
+      "comments": 94,
       "author": "MrFinch",
       "tags": [],
       "date": "2026-12-16T19:19:40+00:00"
@@ -84,8 +153,8 @@
       "source": "hn",
       "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "score": 72,
-      "comments": 22,
+      "score": 131,
+      "comments": 90,
       "author": "throwway262515",
       "tags": [],
       "date": "2026-12-16T19:15:05+00:00"
@@ -93,10 +162,10 @@
     {
       "id": "hn-50924202",
       "source": "hn",
-      "title": "The End of Anna's Archive",
+      "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 1285,
-      "comments": 292,
+      "score": 2365,
+      "comments": 563,
       "author": "jarboot",
       "tags": [],
       "date": "2026-12-16T18:58:40+00:00"
@@ -106,8 +175,8 @@
       "source": "hn",
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "score": 124,
-      "comments": 35,
+      "score": 265,
+      "comments": 74,
       "author": "wondersky",
       "tags": [],
       "date": "2026-12-16T18:45:47+00:00"
@@ -150,8 +219,8 @@
       "source": "hn",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 244,
-      "comments": 104,
+      "score": 375,
+      "comments": 166,
       "author": "eigenBasis",
       "tags": [],
       "date": "2026-12-16T16:23:17+00:00"
@@ -161,8 +230,8 @@
       "source": "hn",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "score": 338,
-      "comments": 259,
+      "score": 420,
+      "comments": 327,
       "author": "deroe",
       "tags": [],
       "date": "2026-12-16T16:22:03+00:00"
@@ -172,11 +241,22 @@
       "source": "hn",
       "title": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 561,
-      "comments": 265,
+      "score": 639,
+      "comments": 302,
       "author": "acossta",
       "tags": [],
       "date": "2026-12-16T16:03:28+00:00"
+    },
+    {
+      "id": "hn-50921498",
+      "source": "hn",
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "score": 110,
+      "comments": 37,
+      "author": "skimberk1",
+      "tags": [],
+      "date": "2026-12-16T16:00:10+00:00"
     },
     {
       "id": "hn-50921426",
@@ -220,8 +300,8 @@
       "source": "hn",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 332,
-      "comments": 95,
+      "score": 433,
+      "comments": 114,
       "author": "alfanick",
       "tags": [],
       "date": "2026-12-16T15:19:06+00:00",
@@ -232,8 +312,8 @@
       "source": "hn",
       "title": "Micron and Apple expand partnership with American-made memory",
       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 358,
-      "comments": 149,
+      "score": 432,
+      "comments": 196,
       "author": "frizlab",
       "tags": [],
       "date": "2026-12-16T14:29:14+00:00"
@@ -1797,6 +1877,17 @@
       ],
       "date": "2026-12-13T17:25:30+09:00",
       "severity": "high"
+    },
+    {
+      "id": "hn-50873899",
+      "source": "hn",
+      "title": "What Is Entropy? A Measure of Just How Little We Know",
+      "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+      "score": 42,
+      "comments": 11,
+      "author": "yeetosaurusrex",
+      "tags": [],
+      "date": "2026-12-13T08:16:41+00:00"
     },
     {
       "id": "qiita-9601243266",
@@ -5287,109 +5378,6 @@
       "date": "2026-12-07T23:34:06+00:00"
     },
     {
-      "id": "qiita-02a72f816a",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "年末ということで振り返りのアドベントカレンダー",
-      "url": "https://qiita.com/qiitasystemi_sm/items/5433e4056d8af8e45ca4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "qiitasystemi_sm",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-08T07:12:54+09:00"
-    },
-    {
-      "id": "qiita-50aa5c7868",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "blueMSX+ を開発・公開した話",
-      "url": "https://qiita.com/hesoten_msx/items/e0ddf61fa8857c4e135d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "hesoten_msx",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-08T07:12:08+09:00"
-    },
-    {
-      "id": "qiita-27738ac16a",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "【本気で学ぶOCI】動画や音楽をOCIのObject Storageだけで配信してみた",
-      "url": "https://qiita.com/na-tamura/items/b9d4e961efec5692ca22?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "na-tamura",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-08T07:10:38+09:00"
-    },
-    {
-      "id": "qiita-c409bac02d",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "「QA前品質」を高めて不具合削減へ～データ可視化とAI活用で築いたプロダクト×QAの協力体制",
-      "url": "https://qiita.com/Hokori/items/871ad5afa199865fae98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Hokori",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-08T07:10:16+09:00"
-    },
-    {
-      "id": "qiita-90ffb46e86",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "友達に「サイトが開かない」と言われたので、趣味のゲームを SLO で監視してみた",
-      "url": "https://qiita.com/yangzaiqi/items/4601fcb9bdae271289b6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "yangzaiqi",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-08T07:10:05+09:00"
-    },
-    {
-      "id": "qiita-b0368ae50a",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題",
-      "url": "https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "yoshitsuguH",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-08T07:10:01+09:00"
-    },
-    {
-      "id": "qiita-510afbe599",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "開発環境から実行したバッチで本番DBを全消しした話",
-      "url": "https://qiita.com/ishi720/items/25cd3edca0e01dfaa6f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "ishi720",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-08T07:05:07+09:00"
-    },
-    {
-      "id": "hn-50800830",
-      "source": "hn",
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "score": 280,
-      "comments": 89,
-      "author": "talboren",
-      "tags": [],
-      "date": "2026-12-07T21:20:41+00:00",
-      "severity": "high"
-    },
-    {
       "id": "ctf-5203425",
       "source": "project",
       "proj_category": "CTF",
@@ -5544,6 +5532,45 @@
       "date": "2023-05-23T17:06:23Z"
     },
     {
+      "id": "zenn-0bb4d6646b",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
+      "url": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
+      "score": null,
+      "author": "OhVIton",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 23:00:07 GMT"
+    },
+    {
+      "id": "zenn-21e6116eec",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした",
+      "url": "https://zenn.dev/naokimat/articles/31d156a8b7f3fe",
+      "score": null,
+      "author": "Naoki",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 21:35:07 GMT"
+    },
+    {
+      "id": "zenn-ca31d6e27a",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
+      "url": "https://zenn.dev/kra8/articles/bc8685bed4e014",
+      "score": null,
+      "author": "kra8",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 13:58:16 GMT"
+    },
+    {
       "id": "zenn-e428905657",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5555,19 +5582,6 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 07:56:24 GMT"
-    },
-    {
-      "id": "zenn-89d022ccb8",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
-      "url": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
-      "score": null,
-      "author": "akeit0",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 07:31:41 GMT"
     },
     {
       "id": "zenn-2ec1733e77",
@@ -5596,19 +5610,6 @@
       "date": "Wed, 16 Dec 2026 03:00:06 GMT"
     },
     {
-      "id": "zenn-88a0d9b22f",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "一人で1,000PRの大型リリースでも、スピードと質を両立させる開発プロセス",
-      "url": "https://zenn.dev/kauche/articles/kauche-launch-speed-and-quality",
-      "score": null,
-      "author": "passion0102",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 03:00:05 GMT"
-    },
-    {
       "id": "zenn-75bd330b68",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5635,19 +5636,6 @@
       "date": "Tue, 15 Dec 2026 23:06:30 GMT"
     },
     {
-      "id": "zenn-d9dfbb4bb8",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
-      "url": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
-      "score": null,
-      "author": "ryhnkmr",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 15:38:50 GMT"
-    },
-    {
       "id": "zenn-e2ac7a1581",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5668,19 +5656,6 @@
       "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
       "score": null,
       "author": "yochimonji",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 15:00:06 GMT"
-    },
-    {
-      "id": "zenn-7a601bfde4",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "Unity 7 の ECS for All とその裏側",
-      "url": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
-      "score": null,
-      "author": "ruccho",
       "tags": [
         "Zenn"
       ],
@@ -5750,6 +5725,19 @@
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 02:52:59 GMT"
+    },
+    {
+      "id": "zenn-edb33aa898",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+      "score": null,
+      "author": "中村友哉",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:16:39 GMT"
     },
     {
       "id": "zenn-7f041423f5",

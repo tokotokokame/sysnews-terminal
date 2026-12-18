@@ -1,14 +1,115 @@
 {
-  "updated_at": "2026-12-18T16:37:26.434634+00:00",
+  "updated_at": "2026-12-18T20:56:32.661866+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "hn-50956920",
+      "source": "hn",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "score": 50,
+      "comments": 25,
+      "author": "notRobot",
+      "tags": [],
+      "date": "2026-12-18T20:30:37+00:00"
+    },
+    {
+      "id": "hn-50956530",
+      "source": "hn",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "score": 28,
+      "comments": 7,
+      "author": "V3sr",
+      "tags": [],
+      "date": "2026-12-18T19:57:18+00:00"
+    },
+    {
+      "id": "hn-50955630",
+      "source": "hn",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "score": 110,
+      "comments": 20,
+      "author": "mikhael",
+      "tags": [],
+      "date": "2026-12-18T18:48:12+00:00"
+    },
+    {
+      "id": "hn-50955223",
+      "source": "hn",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "score": 179,
+      "comments": 37,
+      "author": "dp-hackernews",
+      "tags": [],
+      "date": "2026-12-18T18:20:59+00:00"
+    },
+    {
+      "id": "hn-50955160",
+      "source": "hn",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "score": 70,
+      "comments": 38,
+      "author": "us-merul",
+      "tags": [],
+      "date": "2026-12-18T18:16:57+00:00"
+    },
+    {
+      "id": "hn-50955002",
+      "source": "hn",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "score": 532,
+      "comments": 182,
+      "author": "rendx",
+      "tags": [],
+      "date": "2026-12-18T18:06:01+00:00"
+    },
+    {
+      "id": "hn-50954980",
+      "source": "hn",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "score": 96,
+      "comments": 6,
+      "author": "rendx",
+      "tags": [],
+      "date": "2026-12-18T18:04:36+00:00"
+    },
+    {
+      "id": "qiita-5a06c38d67",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ",
+      "url": "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "shahin0809",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-19T01:53:56+09:00"
+    },
+    {
+      "id": "hn-50953837",
+      "source": "hn",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "score": 37,
+      "comments": 26,
+      "author": "jruohonen",
+      "tags": [],
+      "date": "2026-12-18T16:48:29+00:00"
+    },
     {
       "id": "hn-50953587",
       "source": "hn",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 8,
-      "comments": 1,
+      "score": 450,
+      "comments": 388,
       "author": "_hmj",
       "tags": [],
       "date": "2026-12-18T16:33:12+00:00"
@@ -18,8 +119,8 @@
       "source": "hn",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
-      "score": 39,
-      "comments": 11,
+      "score": 417,
+      "comments": 300,
       "author": "guybedo",
       "tags": [],
       "date": "2026-12-18T16:15:01+00:00"
@@ -29,19 +130,30 @@
       "source": "hn",
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 82,
-      "comments": 16,
+      "score": 320,
+      "comments": 145,
       "author": "ilkkao",
       "tags": [],
       "date": "2026-12-18T16:04:39+00:00"
+    },
+    {
+      "id": "hn-50952346",
+      "source": "hn",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "score": 111,
+      "comments": 33,
+      "author": "xnx",
+      "tags": [],
+      "date": "2026-12-18T14:57:47+00:00"
     },
     {
       "id": "hn-50951802",
       "source": "hn",
       "title": "The Future of Libjpeg-Turbo",
       "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "score": 51,
-      "comments": 23,
+      "score": 181,
+      "comments": 88,
       "author": "Y-bar",
       "tags": [],
       "date": "2026-12-18T14:18:32+00:00"
@@ -51,8 +163,8 @@
       "source": "hn",
       "title": "Contabo got pwned. How bad is it? They'd like to know too",
       "url": "https://chalmovsky.com/posts/contabo",
-      "score": 160,
-      "comments": 36,
+      "score": 290,
+      "comments": 71,
       "author": "chalmovsky",
       "tags": [],
       "date": "2026-12-18T14:10:45+00:00"
@@ -75,8 +187,8 @@
       "source": "hn",
       "title": "Using Apple's foundation models in Wolfram Language sessions",
       "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "score": 48,
-      "comments": 12,
+      "score": 74,
+      "comments": 21,
       "author": "antononcube",
       "tags": [],
       "date": "2026-12-18T13:52:56+00:00"
@@ -86,8 +198,8 @@
       "source": "hn",
       "title": "Long Live Anna's Archive",
       "url": "https://murugappan.com/long-live-annas-archive/",
-      "score": 505,
-      "comments": 156,
+      "score": 1029,
+      "comments": 279,
       "author": "illo",
       "tags": [],
       "date": "2026-12-18T13:33:32+00:00"
@@ -119,11 +231,24 @@
       "source": "hn",
       "title": "IP address retention by ISPs approved in Germany",
       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "score": 354,
-      "comments": 263,
+      "score": 426,
+      "comments": 336,
       "author": "ratio53",
       "tags": [],
       "date": "2026-12-18T11:30:32+00:00"
+    },
+    {
+      "id": "qiita-05d01ffbf7",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "AlphaFold3でEGFR–ゲフィチニブ複合体を予測し、結晶構造（PDB 4I22）と比べてみた",
+      "url": "https://qiita.com/hiroki_nishio/items/ce24545a7ae000127a34?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "hiroki_nishio",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T18:49:48+09:00"
     },
     {
       "id": "hn-50949129",
@@ -152,8 +277,8 @@
       "source": "hn",
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 311,
-      "comments": 130,
+      "score": 415,
+      "comments": 162,
       "author": "matt_d",
       "tags": [],
       "date": "2026-12-18T08:44:07+00:00"
@@ -181,6 +306,19 @@
       "date": "2026-12-18T07:55:04+00:00"
     },
     {
+      "id": "qiita-a9e4599b06",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Sakana AIは3大AIの海で流れを変えるか ── Sakana CodeをClaude Codeと比べてみた",
+      "url": "https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "ryunosukefujie",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T16:12:07+09:00"
+    },
+    {
       "id": "qiita-405be37021",
       "source": "zennqiita",
       "sub_source": "Qiita",
@@ -198,8 +336,8 @@
       "source": "hn",
       "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 485,
-      "comments": 140,
+      "score": 622,
+      "comments": 164,
       "author": "goodburb",
       "tags": [],
       "date": "2026-12-18T05:40:48+00:00"
@@ -221,11 +359,24 @@
       "source": "hn",
       "title": "The Hacker News community in your city",
       "url": "https://meet.hn",
-      "score": 673,
-      "comments": 237,
+      "score": 789,
+      "comments": 264,
       "author": "so-cal-schemer",
       "tags": [],
       "date": "2026-12-18T04:55:30+00:00"
+    },
+    {
+      "id": "qiita-ad03b70519",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Exastroでパラメータだけ差し替えて同じジョブを再実行する手順：設定値が変わってもジョブは作り直さない",
+      "url": "https://qiita.com/Exastro-community/items/85e7ce661d3954a606c7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "Exastro-community",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T13:33:35+09:00"
     },
     {
       "id": "hn-50946994",
@@ -250,6 +401,19 @@
       "date": "2026-12-18T03:26:32+00:00"
     },
     {
+      "id": "qiita-99cdf922f8",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "AI時代の開発に「自分」はいるのか",
+      "url": "https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "s_42",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T11:57:30+09:00"
+    },
+    {
       "id": "hn-50946331",
       "source": "hn",
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
@@ -259,6 +423,19 @@
       "author": "matt_d",
       "tags": [],
       "date": "2026-12-18T02:53:49+00:00"
+    },
+    {
+      "id": "qiita-01e46baac0",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Microsoft Agent Framework のマルチエージェントデザインパターンを Copilot Studio でどこまで組めるか検証してみた",
+      "url": "https://qiita.com/katohiro_fi/items/498ddba770ccae513148?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "katohiro_fi",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T11:22:15+09:00"
     },
     {
       "id": "qiita-69814fd2ea",
@@ -353,12 +530,78 @@
       "date": "2026-12-18T07:14:12+09:00"
     },
     {
+      "id": "qiita-30ee6eb3d0",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "ADK のツールを MCP サーバーに切り出す",
+      "url": "https://qiita.com/tkjaui/items/0c524bc6da18c35c2ef7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "tkjaui",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T07:11:46+09:00"
+    },
+    {
+      "id": "qiita-8baf358230",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "家庭用タイトルのローンチで経験した、ネイティブアプリとは違う上流工程連携の記録",
+      "url": "https://qiita.com/CS-HK91/items/bac7cf7ae0c2e74a556a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "CS-HK91",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T07:08:50+09:00"
+    },
+    {
+      "id": "qiita-d93eadaffc",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "セル・オートマトンで雪を作り、加工でいい感じに降らせる",
+      "url": "https://qiita.com/ikdmdk/items/5dbccbcd70449297ba5c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "ikdmdk",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T07:07:24+09:00"
+    },
+    {
+      "id": "qiita-7a9aef5e5e",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Vercel AI SDK を参考に ― 既存の Java + Vue 3 チャット基盤に Generative UI を自作で入れてみた",
+      "url": "https://qiita.com/emiko_morita/items/c1e8051bc330e7408162?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "emiko_morita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T07:06:27+09:00",
+      "severity": "critical"
+    },
+    {
+      "id": "qiita-280e3dbaaf",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "ハッカソンで見る技術の無駄遣い",
+      "url": "https://qiita.com/kurazu/items/f482e7076530e4206d44?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "kurazu",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T07:04:50+09:00"
+    },
+    {
       "id": "hn-50942995",
       "source": "hn",
       "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
       "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
-      "score": 28,
-      "comments": 5,
+      "score": 71,
+      "comments": 14,
       "author": "NaOH",
       "tags": [],
       "date": "2026-12-17T21:25:56+00:00"
@@ -646,6 +889,19 @@
       "date": "2026-12-17T18:44:44+09:00"
     },
     {
+      "id": "qiita-a5a09c99ba",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【Agents CLI】LangGraphとClaudeに対応！Cloud Shellで試してわかった落とし穴",
+      "url": "https://qiita.com/KyoyaNishida/items/24a331a81233382de831?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "KyoyaNishida",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T18:08:07+09:00"
+    },
+    {
       "id": "hn-50932572",
       "source": "hn",
       "title": "Our buildings have grown uglier",
@@ -655,6 +911,19 @@
       "author": "ersinesen",
       "tags": [],
       "date": "2026-12-17T08:09:41+00:00"
+    },
+    {
+      "id": "qiita-752f5aaa6d",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "戦争アプリ作った【臺海衝突】",
+      "url": "https://qiita.com/yangon/items/dce8ec1e4ce00046413d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "yangon",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T17:07:01+09:00"
     },
     {
       "id": "qiita-7ab6a14cf5",
@@ -685,8 +954,8 @@
       "source": "hn",
       "title": "Gmail \"Send as\" for third-party accounts is staying",
       "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "score": 433,
-      "comments": 168,
+      "score": 483,
+      "comments": 190,
       "author": "nreece",
       "tags": [],
       "date": "2026-12-17T06:42:36+00:00"
@@ -1021,6 +1290,19 @@
         "Qiita"
       ],
       "date": "2026-12-17T07:04:51+09:00"
+    },
+    {
+      "id": "qiita-270d7677f6",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Quarkus を GraalVM ネイティブにしたら Cloud Run の起動は何秒になったか",
+      "url": "https://qiita.com/kyojinnaapyon/items/8d9f0c8e81146d324fd5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "kyojinnaapyon",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:00:18+09:00"
     },
     {
       "id": "hn-50926759",
@@ -2050,6 +2332,17 @@
         "Qiita"
       ],
       "date": "2026-12-15T22:39:15+09:00"
+    },
+    {
+      "id": "hn-50903730",
+      "source": "hn",
+      "title": "I Love APL and Tacit Programming [video]",
+      "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
+      "score": 7,
+      "comments": 1,
+      "author": "surprisetalk",
+      "tags": [],
+      "date": "2026-12-15T12:00:26+00:00"
     },
     {
       "id": "hn-50903585",
@@ -5082,302 +5375,6 @@
       "date": "2026-12-10T17:17:34+00:00"
     },
     {
-      "id": "qiita-edf387c6e0",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Rust 1.100 の中を紹介する",
-      "url": "https://qiita.com/Gingnose/items/2f976f190b59d295d21e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Gingnose",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-11T01:45:56+09:00"
-    },
-    {
-      "id": "qiita-8570f71a46",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "【情シス向け！】Amazon Bedrockと連携したプリザンターMCPサーバーをWeb経由で利用する構成",
-      "url": "https://qiita.com/aToy0m0/items/fe957fd874fc9e1b5564?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "aToy0m0",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-11T00:54:40+09:00"
-    },
-    {
-      "id": "hn-50839932",
-      "source": "hn",
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "score": 325,
-      "comments": 140,
-      "author": "leephillips",
-      "tags": [],
-      "date": "2026-12-10T15:54:36+00:00"
-    },
-    {
-      "id": "hn-50839509",
-      "source": "hn",
-      "title": "Lap: A Lisp Assembly Program for x86-64",
-      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
-      "score": 26,
-      "comments": 4,
-      "author": "nemoniac",
-      "tags": [],
-      "date": "2026-12-10T15:28:41+00:00"
-    },
-    {
-      "id": "qiita-128fa03b05",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "AIの正論に流されて、自分の問いを見失った話",
-      "url": "https://qiita.com/takumu-takahashi/items/ebd521a3faa0a569f076?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "takumu-takahashi",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T23:44:10+09:00"
-    },
-    {
-      "id": "hn-50838363",
-      "source": "hn",
-      "title": "Show HN: I built a retro game console for my kids",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
-      "score": 268,
-      "comments": 63,
-      "author": "simedw",
-      "tags": [],
-      "date": "2026-12-10T14:04:33+00:00"
-    },
-    {
-      "id": "hn-50838361",
-      "source": "hn",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "score": 279,
-      "comments": 43,
-      "author": "acossta",
-      "tags": [],
-      "date": "2026-12-10T14:04:16+00:00"
-    },
-    {
-      "id": "qiita-6f69ee6e05",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順",
-      "url": "https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Exastro-community",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T21:51:56+09:00"
-    },
-    {
-      "id": "qiita-1d72a12bff",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "データ漏洩ってなんで起こるん？",
-      "url": "https://qiita.com/tauchihgyg55/items/2f632f0af329130ebd45?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tauchihgyg55",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T21:50:55+09:00"
-    },
-    {
-      "id": "hn-50837516",
-      "source": "hn",
-      "title": "Qwen-SVG",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "score": 677,
-      "comments": 94,
-      "author": "theanonymousone",
-      "tags": [],
-      "date": "2026-12-10T12:50:21+00:00"
-    },
-    {
-      "id": "qiita-83056f5b85",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "VS Code 1.150 マルチルート Agents：複数リポジトリを1セッションで扱う。ワークスペース・worktree・指示ファイルの注意点",
-      "url": "https://qiita.com/shahin0809/items/ca12683828ddf30ae4db?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "shahin0809",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T21:28:11+09:00"
-    },
-    {
-      "id": "hn-50836838",
-      "source": "hn",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-      "score": 421,
-      "comments": 429,
-      "author": "ftchd",
-      "tags": [],
-      "date": "2026-12-10T11:40:19+00:00"
-    },
-    {
-      "id": "hn-50836021",
-      "source": "hn",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 8,
-      "comments": 0,
-      "author": "janee",
-      "tags": [],
-      "date": "2026-12-10T10:10:33+00:00",
-      "severity": "critical"
-    },
-    {
-      "id": "hn-50835970",
-      "source": "hn",
-      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-      "score": 5,
-      "comments": 1,
-      "author": "tee-es-gee",
-      "tags": [],
-      "date": "2026-12-10T10:04:07+00:00"
-    },
-    {
-      "id": "hn-50835942",
-      "source": "hn",
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-      "score": 6,
-      "comments": 6,
-      "author": "walterbell",
-      "tags": [],
-      "date": "2026-12-10T10:00:28+00:00"
-    },
-    {
-      "id": "qiita-9ac9355139",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Exastroのパラメータシートで、Ansible Playbookの変数に外から値を渡す手順",
-      "url": "https://qiita.com/Exastro-community/items/3dafd257cdebb0a12ddd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Exastro-community",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T18:39:58+09:00"
-    },
-    {
-      "id": "hn-50835779",
-      "source": "hn",
-      "title": "Stolen ebike recovery, the FLIT way",
-      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-      "score": 10,
-      "comments": 3,
-      "author": "mark_undoio",
-      "tags": [],
-      "date": "2026-12-10T09:37:38+00:00"
-    },
-    {
-      "id": "hn-50835309",
-      "source": "hn",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "score": 17,
-      "comments": 2,
-      "author": "romania1",
-      "tags": [],
-      "date": "2026-12-10T08:34:00+00:00"
-    },
-    {
-      "id": "qiita-e8caddac00",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "MicrosoftのAI製品はどれを使えばいいの？（M365 Copilot・Cowork・Code・Copilot Studio・Foundry 選定ディシジョンツリー）",
-      "url": "https://qiita.com/katohiro_fi/items/c6014e1b6d8319d3e5c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "katohiro_fi",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T15:25:20+09:00"
-    },
-    {
-      "id": "hn-50834275",
-      "source": "hn",
-      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-      "url": "https://github.com/apple-aiml-research/ml-simplefold",
-      "score": 29,
-      "comments": 0,
-      "author": "ai2l",
-      "tags": [],
-      "date": "2026-12-10T06:20:01+00:00"
-    },
-    {
-      "id": "hn-50833907",
-      "source": "hn",
-      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
-      "url": "https://awill.co/uwb-pt1",
-      "score": 34,
-      "comments": 15,
-      "author": "aaronw122",
-      "tags": [],
-      "date": "2026-12-10T05:26:16+00:00"
-    },
-    {
-      "id": "hn-50833569",
-      "source": "hn",
-      "title": "Run iOS 27 as an App on Android",
-      "url": "https://github.com/tiann/iDroid",
-      "score": 288,
-      "comments": 105,
-      "author": "jeswin",
-      "tags": [],
-      "date": "2026-12-10T04:39:10+00:00"
-    },
-    {
-      "id": "hn-50833479",
-      "source": "hn",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "score": 343,
-      "comments": 239,
-      "author": "freakynit",
-      "tags": [],
-      "date": "2026-12-10T04:24:35+00:00"
-    },
-    {
-      "id": "qiita-4fc14409f4",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "社会人を迎えるみんなへ",
-      "url": "https://qiita.com/kawaige-nai/items/12de0f0320c8eac518c7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "kawaige-nai",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T12:50:11+09:00"
-    },
-    {
-      "id": "qiita-6cdefe9336",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Fable5.2で自動車教習所ドライビングスクールを作った",
-      "url": "https://qiita.com/yangon/items/2fb1d6902bc7a6f6e534?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "yangon",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T11:46:45+09:00"
-    },
-    {
       "id": "ctf-5203425",
       "source": "project",
       "proj_category": "CTF",
@@ -5420,46 +5417,60 @@
       "date": "2026-11-28T05:25:46Z"
     },
     {
-      "id": "ctf-5119012",
+      "id": "ctf-5059993",
       "source": "project",
       "proj_category": "CTF",
-      "title": "Security Assessment: SwagShop (Hack The Box) — Penetration Testing Report",
-      "url": "https://dev.to/araizcorp/security-assessment-swagshop-hack-the-box-penetration-testing-report-4jld",
+      "title": "The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Paths Ever Made",
+      "url": "https://dev.to/seclabs/the-real-deal-why-hack-the-box-cpts-is-one-of-the-best-commercial-pentesting-paths-ever-made-25bf",
       "score": 0,
       "author": "CTF Platform",
       "tags": [
         "CTF",
         "Security"
       ],
-      "date": "2026-11-25T20:07:41Z"
+      "date": "2026-11-17T21:05:19Z"
     },
     {
-      "id": "ctf-5118966",
+      "id": "ctf-5059901",
       "source": "project",
       "proj_category": "CTF",
-      "title": "Security Assessment: Silo (Hack The Box) — Penetration Testing Report",
-      "url": "https://dev.to/araizcorp/security-assessment-silo-hack-the-box-penetration-testing-report-48em",
+      "title": "The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Courses Ever Made",
+      "url": "https://dev.to/seclabs/the-real-deal-why-hack-the-box-cpts-is-one-of-the-best-commercial-pentesting-courses-ever-made-139f",
       "score": 0,
       "author": "CTF Platform",
       "tags": [
         "CTF",
         "Security"
       ],
-      "date": "2026-11-25T19:55:07Z"
+      "date": "2026-11-17T20:35:44Z"
     },
     {
-      "id": "ctf-5118964",
+      "id": "ctf-5029821",
       "source": "project",
       "proj_category": "CTF",
-      "title": "Security Assessment: Reel2 (Hack The Box) — Penetration Testing Report",
-      "url": "https://dev.to/araizcorp/security-assessment-reel2-hack-the-box-penetration-testing-report-1k01",
+      "title": "HTB - Timelapse Writeup - no Metasploit",
+      "url": "https://dev.to/nekohige/htb-timelapse-writeup-no-metasploit-3p0k",
       "score": 0,
       "author": "CTF Platform",
       "tags": [
         "CTF",
         "Security"
       ],
-      "date": "2026-11-25T19:54:34Z"
+      "date": "2026-11-13T12:25:16Z"
+    },
+    {
+      "id": "ctf-5010862",
+      "source": "project",
+      "proj_category": "CTF",
+      "title": "HTB - Blackfield Writeup - no Metasploit",
+      "url": "https://dev.to/nekohige/htb-blackfield-writeup-no-metasploit-3j8p",
+      "score": 0,
+      "author": "CTF Platform",
+      "tags": [
+        "CTF",
+        "Security"
+      ],
+      "date": "2026-11-10T12:14:43Z"
     },
     {
       "id": "ghrel-projectdiscovery_nuclei-367195598",

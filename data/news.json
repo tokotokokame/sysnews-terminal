@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-18T20:56:32.661866+00:00",
+  "updated_at": "2026-12-19T00:09:28.030666+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "hn-50958822",
+      "source": "hn",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "score": 74,
+      "comments": 4,
+      "author": "modulovalue",
+      "tags": [],
+      "date": "2026-12-18T23:17:24+00:00"
+    },
+    {
+      "id": "hn-50958326",
+      "source": "hn",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "score": 8,
+      "comments": 0,
+      "author": "Betelbuddy",
+      "tags": [],
+      "date": "2026-12-18T22:32:29+00:00"
+    },
+    {
+      "id": "hn-50957839",
+      "source": "hn",
+      "title": "Immich v4.0",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "score": 100,
+      "comments": 28,
+      "author": "crtasm",
+      "tags": [],
+      "date": "2026-12-18T21:51:46+00:00"
+    },
+    {
+      "id": "hn-50957790",
+      "source": "hn",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "score": 139,
+      "comments": 88,
+      "author": "notfried",
+      "tags": [],
+      "date": "2026-12-18T21:47:17+00:00"
+    },
+    {
+      "id": "hn-50957517",
+      "source": "hn",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "score": 230,
+      "comments": 73,
+      "author": "giancarlostoro",
+      "tags": [],
+      "date": "2026-12-18T21:24:54+00:00"
+    },
+    {
+      "id": "hn-50957204",
+      "source": "hn",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "score": 138,
+      "comments": 48,
+      "author": "MadrasThorn",
+      "tags": [],
+      "date": "2026-12-18T20:56:56+00:00"
+    },
+    {
+      "id": "hn-50957129",
+      "source": "hn",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "url": "https://subjective.work/blog/piskuit/en.html",
+      "score": 22,
+      "comments": 1,
+      "author": "hyproxia",
+      "tags": [],
+      "date": "2026-12-18T20:51:03+00:00",
+      "severity": "high"
+    },
+    {
+      "id": "hn-50957123",
+      "source": "hn",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "score": 169,
+      "comments": 110,
+      "author": "aghuang",
+      "tags": [],
+      "date": "2026-12-18T20:50:26+00:00",
+      "severity": "critical"
+    },
     {
       "id": "hn-50956920",
       "source": "hn",
@@ -14,12 +104,23 @@
       "date": "2026-12-18T20:30:37+00:00"
     },
     {
+      "id": "hn-50956647",
+      "source": "hn",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "score": 91,
+      "comments": 7,
+      "author": "colejohnson66",
+      "tags": [],
+      "date": "2026-12-18T20:06:49+00:00"
+    },
+    {
       "id": "hn-50956530",
       "source": "hn",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
-      "score": 28,
-      "comments": 7,
+      "score": 174,
+      "comments": 65,
       "author": "V3sr",
       "tags": [],
       "date": "2026-12-18T19:57:18+00:00"
@@ -40,8 +141,8 @@
       "source": "hn",
       "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
       "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "score": 179,
-      "comments": 37,
+      "score": 324,
+      "comments": 66,
       "author": "dp-hackernews",
       "tags": [],
       "date": "2026-12-18T18:20:59+00:00"
@@ -62,8 +163,8 @@
       "source": "hn",
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "score": 532,
-      "comments": 182,
+      "score": 817,
+      "comments": 258,
       "author": "rendx",
       "tags": [],
       "date": "2026-12-18T18:06:01+00:00"
@@ -73,8 +174,8 @@
       "source": "hn",
       "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "url": "https://github.com/emberian/swarmholler",
-      "score": 96,
-      "comments": 6,
+      "score": 185,
+      "comments": 12,
       "author": "rendx",
       "tags": [],
       "date": "2026-12-18T18:04:36+00:00"
@@ -97,8 +198,8 @@
       "source": "hn",
       "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
       "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-      "score": 37,
-      "comments": 26,
+      "score": 78,
+      "comments": 58,
       "author": "jruohonen",
       "tags": [],
       "date": "2026-12-18T16:48:29+00:00"
@@ -108,8 +209,8 @@
       "source": "hn",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 450,
-      "comments": 388,
+      "score": 582,
+      "comments": 472,
       "author": "_hmj",
       "tags": [],
       "date": "2026-12-18T16:33:12+00:00"
@@ -119,8 +220,8 @@
       "source": "hn",
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
-      "score": 417,
-      "comments": 300,
+      "score": 545,
+      "comments": 343,
       "author": "guybedo",
       "tags": [],
       "date": "2026-12-18T16:15:01+00:00"
@@ -130,8 +231,8 @@
       "source": "hn",
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "score": 320,
-      "comments": 145,
+      "score": 378,
+      "comments": 166,
       "author": "ilkkao",
       "tags": [],
       "date": "2026-12-18T16:04:39+00:00"
@@ -141,8 +242,8 @@
       "source": "hn",
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
       "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "score": 111,
-      "comments": 33,
+      "score": 161,
+      "comments": 37,
       "author": "xnx",
       "tags": [],
       "date": "2026-12-18T14:57:47+00:00"
@@ -152,8 +253,8 @@
       "source": "hn",
       "title": "The Future of Libjpeg-Turbo",
       "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "score": 181,
-      "comments": 88,
+      "score": 241,
+      "comments": 114,
       "author": "Y-bar",
       "tags": [],
       "date": "2026-12-18T14:18:32+00:00"
@@ -198,8 +299,8 @@
       "source": "hn",
       "title": "Long Live Anna's Archive",
       "url": "https://murugappan.com/long-live-annas-archive/",
-      "score": 1029,
-      "comments": 279,
+      "score": 1102,
+      "comments": 298,
       "author": "illo",
       "tags": [],
       "date": "2026-12-18T13:33:32+00:00"
@@ -277,8 +378,8 @@
       "source": "hn",
       "title": "Lies, Damned Lies, and AI Benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 415,
-      "comments": 162,
+      "score": 461,
+      "comments": 170,
       "author": "matt_d",
       "tags": [],
       "date": "2026-12-18T08:44:07+00:00"
@@ -948,6 +1049,17 @@
       "author": "ls65536",
       "tags": [],
       "date": "2026-12-17T07:21:02+00:00"
+    },
+    {
+      "id": "hn-50931992",
+      "source": "hn",
+      "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+      "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
+      "score": 10,
+      "comments": 1,
+      "author": "1659447091",
+      "tags": [],
+      "date": "2026-12-17T07:04:24+00:00"
     },
     {
       "id": "hn-50931799",
@@ -1671,6 +1783,17 @@
       "date": "2026-12-16T14:01:47+00:00"
     },
     {
+      "id": "hn-50919657",
+      "source": "hn",
+      "title": "Solution for Noita's eye messages puzzle",
+      "url": "https://github.com/Amon0x/noita-eyes",
+      "score": 9,
+      "comments": 4,
+      "author": "danso",
+      "tags": [],
+      "date": "2026-12-16T13:52:53+00:00"
+    },
+    {
       "id": "hn-50918356",
       "source": "hn",
       "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
@@ -2338,8 +2461,8 @@
       "source": "hn",
       "title": "I Love APL and Tacit Programming [video]",
       "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
-      "score": 7,
-      "comments": 1,
+      "score": 35,
+      "comments": 7,
       "author": "surprisetalk",
       "tags": [],
       "date": "2026-12-15T12:00:26+00:00"
@@ -5249,130 +5372,6 @@
       "author": "gwehrli",
       "tags": [],
       "date": "2026-12-10T20:13:06+00:00"
-    },
-    {
-      "id": "hn-50843623",
-      "source": "hn",
-      "title": "MyTcl Is a Tcl/Tk IDE",
-      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
-      "score": 95,
-      "comments": 21,
-      "author": "blacksqr",
-      "tags": [],
-      "date": "2026-12-10T20:06:35+00:00"
-    },
-    {
-      "id": "hn-50843600",
-      "source": "hn",
-      "title": "German restaurant serves up the full grandma experience",
-      "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
-      "score": 118,
-      "comments": 59,
-      "author": "NaOH",
-      "tags": [],
-      "date": "2026-12-10T20:05:21+00:00"
-    },
-    {
-      "id": "hn-50843521",
-      "source": "hn",
-      "title": "Attention really is all you need",
-      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-      "score": 412,
-      "comments": 155,
-      "author": "nick007",
-      "tags": [],
-      "date": "2026-12-10T20:01:47+00:00"
-    },
-    {
-      "id": "hn-50843169",
-      "source": "hn",
-      "title": "Art is best seen in person",
-      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-      "score": 91,
-      "comments": 53,
-      "author": "stackbutterflow",
-      "tags": [],
-      "date": "2026-12-10T19:40:09+00:00"
-    },
-    {
-      "id": "hn-50843159",
-      "source": "hn",
-      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "score": 106,
-      "comments": 15,
-      "author": "wondersky",
-      "tags": [],
-      "date": "2026-12-10T19:39:30+00:00"
-    },
-    {
-      "id": "hn-50843120",
-      "source": "hn",
-      "title": "Grafana introduces open-weight models for Observability",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-      "score": 191,
-      "comments": 13,
-      "author": "shorez",
-      "tags": [],
-      "date": "2026-12-10T19:37:37+00:00"
-    },
-    {
-      "id": "hn-50842801",
-      "source": "hn",
-      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
-      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-      "score": 260,
-      "comments": 186,
-      "author": "u1hcw9nx",
-      "tags": [],
-      "date": "2026-12-10T19:17:07+00:00",
-      "severity": "high"
-    },
-    {
-      "id": "qiita-a0b52416dc",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Out-of-Order実行のありがたみを観測したい",
-      "url": "https://qiita.com/Latte72R/items/547a48b47df6944e43b1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Latte72R",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-11T04:14:24+09:00"
-    },
-    {
-      "id": "hn-50842627",
-      "source": "hn",
-      "title": "A Brain Tumor Patient's Journey",
-      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-      "score": 78,
-      "comments": 13,
-      "author": "sebg",
-      "tags": [],
-      "date": "2026-12-10T19:07:16+00:00"
-    },
-    {
-      "id": "hn-50842081",
-      "source": "hn",
-      "title": "Evangelion UI",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "score": 402,
-      "comments": 93,
-      "author": "frownyface",
-      "tags": [],
-      "date": "2026-12-10T18:28:53+00:00"
-    },
-    {
-      "id": "hn-50841026",
-      "source": "hn",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "score": 447,
-      "comments": 252,
-      "author": "acossta",
-      "tags": [],
-      "date": "2026-12-10T17:17:34+00:00"
     },
     {
       "id": "ctf-5203425",

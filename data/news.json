@@ -1,14 +1,60 @@
 {
-  "updated_at": "2026-12-20T19:27:51.364279+00:00",
+  "updated_at": "2026-12-20T22:41:05.844578+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "hn-50981693",
+      "source": "hn",
+      "title": "An Unneccessary Number of Alphas",
+      "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "score": 11,
+      "comments": 0,
+      "author": "todsacerdoti",
+      "tags": [],
+      "date": "2026-12-20T21:04:16+00:00"
+    },
+    {
+      "id": "hn-50981562",
+      "source": "hn",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "score": 26,
+      "comments": 0,
+      "author": "wojfilgames",
+      "tags": [],
+      "date": "2026-12-20T20:53:11+00:00"
+    },
+    {
+      "id": "hn-50980867",
+      "source": "hn",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 193,
+      "comments": 52,
+      "author": "sdko",
+      "tags": [],
+      "date": "2026-12-20T19:52:05+00:00"
+    },
+    {
+      "id": "qiita-50e4de714b",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Copilot code review が GA：Adaptive / Max の費用、30% オフ、1/14 の既定値変更、重大度フィルター",
+      "url": "https://qiita.com/shahin0809/items/77113e4d4123c4375dba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "shahin0809",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T03:38:01+09:00"
+    },
     {
       "id": "hn-50979897",
       "source": "hn",
       "title": "3FS: High Performance Distributed Filesystem",
       "url": "https://github.com/deepseek-ai/3fs",
-      "score": 87,
-      "comments": 24,
+      "score": 215,
+      "comments": 45,
       "author": "anigbrowl",
       "tags": [],
       "date": "2026-12-20T18:22:56+00:00"
@@ -18,19 +64,30 @@
       "source": "hn",
       "title": "A 17 year old macOS bug",
       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 33,
-      "comments": 2,
+      "score": 107,
+      "comments": 13,
       "author": "todsacerdoti",
       "tags": [],
       "date": "2026-12-20T18:11:16+00:00"
+    },
+    {
+      "id": "hn-50979732",
+      "source": "hn",
+      "title": "What models do when humanity disappears",
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "score": 45,
+      "comments": 16,
+      "author": "AureliusMA",
+      "tags": [],
+      "date": "2026-12-20T18:09:31+00:00"
     },
     {
       "id": "hn-50979538",
       "source": "hn",
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
       "url": "https://luxir.org/",
-      "score": 17,
-      "comments": 0,
+      "score": 76,
+      "comments": 13,
       "author": "kordlessagain",
       "tags": [],
       "date": "2026-12-20T17:54:24+00:00",
@@ -41,8 +98,8 @@
       "source": "hn",
       "title": "Lode Runner 2099 (now with online vs/coop play)",
       "url": "https://loderunner2099.techpique.com",
-      "score": 11,
-      "comments": 2,
+      "score": 46,
+      "comments": 14,
       "author": "indigodaddy",
       "tags": [],
       "date": "2026-12-20T17:41:43+00:00"
@@ -70,12 +127,25 @@
       "date": "2026-12-20T16:41:00+00:00"
     },
     {
+      "id": "qiita-3465da86c4",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【Google Cloud】AWSの感覚で触るとずれる！プロジェクト・API・VPC・IAMの違い早見表",
+      "url": "https://qiita.com/KyoyaNishida/items/12528d550cf92a24f678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "KyoyaNishida",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T01:14:01+09:00"
+    },
+    {
       "id": "hn-50977830",
       "source": "hn",
       "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
       "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "score": 56,
-      "comments": 21,
+      "score": 73,
+      "comments": 42,
       "author": "wallflower",
       "tags": [],
       "date": "2026-12-20T15:23:44+00:00"
@@ -107,8 +177,8 @@
       "source": "hn",
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
-      "score": 1183,
-      "comments": 485,
+      "score": 1309,
+      "comments": 564,
       "author": "ashbreaker",
       "tags": [],
       "date": "2026-12-20T12:37:23+00:00"
@@ -153,11 +223,37 @@
       "source": "hn",
       "title": "40C3 – Schedule Calendar",
       "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "score": 154,
-      "comments": 24,
+      "score": 197,
+      "comments": 35,
       "author": "qwertox",
       "tags": [],
       "date": "2026-12-20T10:20:00+00:00"
+    },
+    {
+      "id": "qiita-9188216cf5",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解",
+      "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "Pulsar-K",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T18:56:45+09:00"
+    },
+    {
+      "id": "qiita-b3b716abf7",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Power BIの「担当者が異動すると更新が止まる」問題をWorkspace Identityで解決したい",
+      "url": "https://qiita.com/k_maki/items/c9956e6ec42a3b26b91b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "k_maki",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T17:58:27+09:00"
     },
     {
       "id": "qiita-f0abfbe1ca",
@@ -172,6 +268,19 @@
       ],
       "date": "2026-12-20T17:43:02+09:00",
       "severity": "high"
+    },
+    {
+      "id": "qiita-9463482f40",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【Oracle AI Database@マルチクラウド】3つの認定で比較したクラウドとの繋ぎ方",
+      "url": "https://qiita.com/KyoyaNishida/items/ba8cb9222d6af6dfed5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "KyoyaNishida",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T16:57:42+09:00"
     },
     {
       "id": "hn-50974465",
@@ -189,11 +298,50 @@
       "source": "hn",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 453,
-      "comments": 116,
+      "score": 514,
+      "comments": 132,
       "author": "colinmcd",
       "tags": [],
       "date": "2026-12-20T07:48:49+00:00"
+    },
+    {
+      "id": "qiita-e68541fd8b",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "手書きでプログラミングしてみた",
+      "url": "https://qiita.com/k-morita412/items/e63b6984d01d67fef67a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "k-morita412",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T16:03:01+09:00"
+    },
+    {
+      "id": "qiita-bd54597114",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Databricksのゴールドレイヤーでは何をするのか",
+      "url": "https://qiita.com/yomogi_enginner/items/c5c61619c0af35e0fd5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "yomogi_enginner",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T15:50:58+09:00"
+    },
+    {
+      "id": "qiita-1e0de56c58",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "君たちはどうTRIMるか ― Amazon EBS Adaptive VolumesのTRIMと性能負荷を実機で測定してみた",
+      "url": "https://qiita.com/hachi3tsu/items/e865de8fd63838347d18?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "hachi3tsu",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T15:31:26+09:00"
     },
     {
       "id": "qiita-672ec7b9c2",
@@ -220,6 +368,19 @@
         "Qiita"
       ],
       "date": "2026-12-20T13:43:38+09:00"
+    },
+    {
+      "id": "qiita-26d7a5e258",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "CopilotライセンスなしでWork IQ APIをPowerShellから叩いてみた",
+      "url": "https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "DaddyDaddy",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T12:39:26+09:00"
     },
     {
       "id": "hn-50973175",
@@ -281,6 +442,19 @@
       "date": "2026-12-20T11:39:49+09:00"
     },
     {
+      "id": "qiita-e0a0cd32c5",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【非エンジニア向け】Slackの名前に休暇情報を自動で書く仕組み",
+      "url": "https://qiita.com/sh-kimura1106/items/96e2fb7c165b6fdb4e1c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "sh-kimura1106",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T11:27:45+09:00"
+    },
+    {
       "id": "hn-50972693",
       "source": "hn",
       "title": "Claudnt: A chatbot that refuses every request",
@@ -325,6 +499,19 @@
         "Qiita"
       ],
       "date": "2026-12-20T09:00:17+09:00"
+    },
+    {
+      "id": "qiita-0d021e734d",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "［構成図と比較表で見る］Bedrock AgentCoreで動くAIエージェントのセキュリティ機能のまとめ",
+      "url": "https://qiita.com/j2-yano/items/41da4a4b2ed1740de097?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "j2-yano",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T08:57:32+09:00"
     },
     {
       "id": "qiita-e52d2f7530",
@@ -410,6 +597,19 @@
         "Qiita"
       ],
       "date": "2026-12-20T07:08:03+09:00"
+    },
+    {
+      "id": "qiita-f92b02667f",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "野良プロダクトエンジニアとして生きる",
+      "url": "https://qiita.com/s_satoh/items/e1716d65c93ec70e6498?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "s_satoh",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T07:05:38+09:00"
     },
     {
       "id": "hn-50969998",
@@ -608,8 +808,8 @@
       "source": "hn",
       "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "score": 89,
-      "comments": 10,
+      "score": 110,
+      "comments": 13,
       "author": "moyer",
       "tags": [],
       "date": "2026-12-19T14:15:53+00:00"
@@ -813,8 +1013,8 @@
       "source": "hn",
       "title": "The next version of Bluetooth will stream video",
       "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-      "score": 40,
-      "comments": 24,
+      "score": 82,
+      "comments": 62,
       "author": "DamnInteresting",
       "tags": [],
       "date": "2026-12-19T02:13:35+00:00"
@@ -1302,8 +1502,8 @@
       "source": "hn",
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 105,
-      "comments": 3,
+      "score": 266,
+      "comments": 33,
       "author": "ModelForge",
       "tags": [],
       "date": "2026-12-18T14:51:24+00:00"
@@ -1364,6 +1564,17 @@
       "author": "jashkenas",
       "tags": [],
       "date": "2026-12-18T13:52:39+00:00"
+    },
+    {
+      "id": "hn-50951409",
+      "source": "hn",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "score": 5,
+      "comments": 2,
+      "author": "bookofjoe",
+      "tags": [],
+      "date": "2026-12-18T13:48:10+00:00"
     },
     {
       "id": "hn-50951237",
@@ -1771,8 +1982,8 @@
       "source": "hn",
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 239,
-      "comments": 88,
+      "score": 286,
+      "comments": 107,
       "author": "cauliflower99",
       "tags": [],
       "date": "2026-12-18T00:31:00+00:00"
@@ -2018,8 +2229,8 @@
       "source": "hn",
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
       "url": "https://mightycamera.com/pro",
-      "score": 162,
-      "comments": 49,
+      "score": 187,
+      "comments": 59,
       "author": "asadm",
       "tags": [],
       "date": "2026-12-17T17:41:40+00:00"
@@ -2106,8 +2317,8 @@
       "source": "hn",
       "title": "Rome: Rise and Fall – A new C64 strategy game",
       "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "score": 125,
-      "comments": 41,
+      "score": 168,
+      "comments": 57,
       "author": "ibobev",
       "tags": [],
       "date": "2026-12-17T15:51:17+00:00"
@@ -2225,6 +2436,17 @@
       "date": "2026-12-17T14:05:39+00:00"
     },
     {
+      "id": "hn-50935846",
+      "source": "hn",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "score": 73,
+      "comments": 17,
+      "author": "surprisetalk",
+      "tags": [],
+      "date": "2026-12-17T14:00:17+00:00"
+    },
+    {
       "id": "hn-50935372",
       "source": "hn",
       "title": "The idea was so cool I just had to try it",
@@ -2280,6 +2502,17 @@
       "author": "hcaz",
       "tags": [],
       "date": "2026-12-17T12:12:01+00:00"
+    },
+    {
+      "id": "hn-50934262",
+      "source": "hn",
+      "title": "Valk Lang 0.11 Release",
+      "url": "https://valk-lang.dev/blog/valk-0-11",
+      "score": 23,
+      "comments": 10,
+      "author": "ctxcode",
+      "tags": [],
+      "date": "2026-12-17T11:34:49+00:00"
     },
     {
       "id": "qiita-e3d5ee4c64",
@@ -3825,6 +4058,17 @@
       "date": "2026-12-15T21:57:34+00:00"
     },
     {
+      "id": "hn-50911125",
+      "source": "hn",
+      "title": "Leo I and Univac I: The Race to Build the First Business Computer",
+      "url": "https://ieeexplore.ieee.org/document/11835877",
+      "score": 11,
+      "comments": 1,
+      "author": "jwstarr",
+      "tags": [],
+      "date": "2026-12-15T21:37:43+00:00"
+    },
+    {
       "id": "hn-50910904",
       "source": "hn",
       "title": "Statement on Blacklight Findings",
@@ -5063,184 +5307,6 @@
       "date": "2026-12-13T08:54:24+00:00"
     },
     {
-      "id": "qiita-173d0b5bc0",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "場当たり的な対策では生成AIは止められない ― いくら禁止文字を足しても生成AIが別ルートで脆弱性を見つける話",
-      "url": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tamura__246",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T17:25:30+09:00",
-      "severity": "high"
-    },
-    {
-      "id": "hn-50873899",
-      "source": "hn",
-      "title": "What Is Entropy? A Measure of Just How Little We Know",
-      "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
-      "score": 42,
-      "comments": 11,
-      "author": "yeetosaurusrex",
-      "tags": [],
-      "date": "2026-12-13T08:16:41+00:00"
-    },
-    {
-      "id": "qiita-9601243266",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "子育てしながら資格取得する時のコツ",
-      "url": "https://qiita.com/shota0616/items/1c34d3de19963ece249f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "shota0616",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T16:14:41+09:00"
-    },
-    {
-      "id": "hn-50873515",
-      "source": "hn",
-      "title": "Myths of Maths: The Golden Ratio",
-      "url": "https://plus.maths.org/myths-maths-golden-ratio",
-      "score": 70,
-      "comments": 17,
-      "author": "vismit2000",
-      "tags": [],
-      "date": "2026-12-13T07:04:43+00:00"
-    },
-    {
-      "id": "qiita-67fd31e40b",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "行政事務標準文字のテストケース",
-      "url": "https://qiita.com/local_devya/items/d1289d0f791277b9c364?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "local_devya",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T15:11:48+09:00"
-    },
-    {
-      "id": "qiita-bc28e10538",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "フィジカル人間に残る仕事は、ドサ回りしかないのかもしれない",
-      "url": "https://qiita.com/masspeaks/items/7c5916e36ed04b2a7e49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "masspeaks",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T14:38:08+09:00"
-    },
-    {
-      "id": "hn-50873078",
-      "source": "hn",
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "score": 298,
-      "comments": 197,
-      "author": "rurban",
-      "tags": [],
-      "date": "2026-12-13T05:21:47+00:00"
-    },
-    {
-      "id": "hn-50872883",
-      "source": "hn",
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "score": 170,
-      "comments": 23,
-      "author": "flotwig",
-      "tags": [],
-      "date": "2026-12-13T04:34:55+00:00"
-    },
-    {
-      "id": "hn-50872748",
-      "source": "hn",
-      "title": "A guide through civil court for people who show up alone",
-      "url": "https://free.law/justice-initiatives/litigant-portal/",
-      "score": 158,
-      "comments": 43,
-      "author": "mooreds",
-      "tags": [],
-      "date": "2026-12-13T04:08:35+00:00"
-    },
-    {
-      "id": "hn-50872677",
-      "source": "hn",
-      "title": "Opus and Sonnet keep breaking written rules in skills",
-      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-      "score": 190,
-      "comments": 133,
-      "author": "romania1",
-      "tags": [],
-      "date": "2026-12-13T03:53:26+00:00"
-    },
-    {
-      "id": "qiita-acde503980",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "AI-DLCでゴルフASMRアプリを作ったら、品質担保とSIerのこれからを考え込んでしまった話",
-      "url": "https://qiita.com/ogwkota/items/8087cd9f1470bffa19c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "ogwkota",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T11:19:21+09:00"
-    },
-    {
-      "id": "qiita-4932a441fd",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "DuckDBで「神奈川の真ん中」問題に終止符を打つ",
-      "url": "https://qiita.com/nkmr_RL/items/3dc45261e0ee640ec2ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "nkmr_RL",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T10:57:16+09:00"
-    },
-    {
-      "id": "hn-50871734",
-      "source": "hn",
-      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "score": 58,
-      "comments": 34,
-      "author": "haunter",
-      "tags": [],
-      "date": "2026-12-13T01:05:38+00:00"
-    },
-    {
-      "id": "hn-50871717",
-      "source": "hn",
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "score": 129,
-      "comments": 19,
-      "author": "gmays",
-      "tags": [],
-      "date": "2026-12-13T01:03:29+00:00"
-    },
-    {
-      "id": "hn-50871407",
-      "source": "hn",
-      "title": "Installing PWA just became way easier",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-      "score": 278,
-      "comments": 147,
-      "author": "sandromaglione",
-      "tags": [],
-      "date": "2026-12-13T00:21:40+00:00"
-    },
-    {
       "id": "ctf-5250771",
       "source": "project",
       "proj_category": "CTF",
@@ -5255,17 +5321,6 @@
       "date": "2026-12-12T23:23:32Z"
     },
     {
-      "id": "hn-50870960",
-      "source": "hn",
-      "title": "Historic England's Vanishing Archive",
-      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
-      "score": 38,
-      "comments": 7,
-      "author": "e5jh",
-      "tags": [],
-      "date": "2026-12-12T23:22:19+00:00"
-    },
-    {
       "id": "ctf-5250757",
       "source": "project",
       "proj_category": "CTF",
@@ -5278,52 +5333,6 @@
         "Security"
       ],
       "date": "2026-12-12T23:18:52Z"
-    },
-    {
-      "id": "hn-50870672",
-      "source": "hn",
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "score": 447,
-      "comments": 258,
-      "author": "pelican0",
-      "tags": [],
-      "date": "2026-12-12T22:48:46+00:00"
-    },
-    {
-      "id": "hn-50870425",
-      "source": "hn",
-      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-      "score": 40,
-      "comments": 12,
-      "author": "scuppernong",
-      "tags": [],
-      "date": "2026-12-12T22:26:36+00:00"
-    },
-    {
-      "id": "hn-50870327",
-      "source": "hn",
-      "title": "BMDS – Bare Metal Do Stuff",
-      "url": "https://github.com/jthwho/bmds",
-      "score": 46,
-      "comments": 12,
-      "author": "AlexeyBrin",
-      "tags": [],
-      "date": "2026-12-12T22:17:45+00:00"
-    },
-    {
-      "id": "qiita-3f932b7afe",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "「焦らなくていいよ」と1か月前の自分に言いたい、新卒1年目の振り返り",
-      "url": "https://qiita.com/tsunami273/items/5d88f82c1baa55cd404c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tsunami273",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T07:12:18+09:00"
     },
     {
       "id": "ctf-5203425",

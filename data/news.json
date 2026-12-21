@@ -1,7 +1,77 @@
 {
-  "updated_at": "2026-12-20T22:41:05.844578+00:00",
+  "updated_at": "2026-12-21T01:50:39.542156+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "hn-50983734",
+      "source": "hn",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "score": 70,
+      "comments": 30,
+      "author": "g42gregory",
+      "tags": [],
+      "date": "2026-12-21T00:50:08+00:00"
+    },
+    {
+      "id": "hn-50983657",
+      "source": "hn",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "score": 5,
+      "comments": 3,
+      "author": "zanek",
+      "tags": [],
+      "date": "2026-12-21T00:41:17+00:00",
+      "severity": "critical"
+    },
+    {
+      "id": "hn-50983461",
+      "source": "hn",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "score": 36,
+      "comments": 8,
+      "author": "tomclancy",
+      "tags": [],
+      "date": "2026-12-21T00:22:16+00:00"
+    },
+    {
+      "id": "qiita-0d021e734d",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "［構成図と比較表で見る］Bedrock AgentCoreで動くAIエージェントのセキュリティ機能のまとめ",
+      "url": "https://qiita.com/j2-yano/items/41da4a4b2ed1740de097?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "j2-yano",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T08:25:51+09:00"
+    },
+    {
+      "id": "hn-50982994",
+      "source": "hn",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "score": 116,
+      "comments": 71,
+      "author": "p-s-v",
+      "tags": [],
+      "date": "2026-12-20T23:18:37+00:00",
+      "severity": "high"
+    },
+    {
+      "id": "hn-50982646",
+      "source": "hn",
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "score": 35,
+      "comments": 2,
+      "author": "frozenseven",
+      "tags": [],
+      "date": "2026-12-20T22:37:03+00:00"
+    },
     {
       "id": "hn-50981693",
       "source": "hn",
@@ -18,8 +88,8 @@
       "source": "hn",
       "title": "Iskierka – programming language for synthetic data generation",
       "url": "https://github.com/wojfil/iskierka",
-      "score": 26,
-      "comments": 0,
+      "score": 56,
+      "comments": 3,
       "author": "wojfilgames",
       "tags": [],
       "date": "2026-12-20T20:53:11+00:00"
@@ -27,10 +97,10 @@
     {
       "id": "hn-50980867",
       "source": "hn",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 193,
-      "comments": 52,
+      "score": 470,
+      "comments": 144,
       "author": "sdko",
       "tags": [],
       "date": "2026-12-20T19:52:05+00:00"
@@ -53,8 +123,8 @@
       "source": "hn",
       "title": "3FS: High Performance Distributed Filesystem",
       "url": "https://github.com/deepseek-ai/3fs",
-      "score": 215,
-      "comments": 45,
+      "score": 254,
+      "comments": 54,
       "author": "anigbrowl",
       "tags": [],
       "date": "2026-12-20T18:22:56+00:00"
@@ -64,8 +134,8 @@
       "source": "hn",
       "title": "A 17 year old macOS bug",
       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 107,
-      "comments": 13,
+      "score": 152,
+      "comments": 19,
       "author": "todsacerdoti",
       "tags": [],
       "date": "2026-12-20T18:11:16+00:00"
@@ -86,8 +156,8 @@
       "source": "hn",
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
       "url": "https://luxir.org/",
-      "score": 76,
-      "comments": 13,
+      "score": 113,
+      "comments": 19,
       "author": "kordlessagain",
       "tags": [],
       "date": "2026-12-20T17:54:24+00:00",
@@ -98,8 +168,8 @@
       "source": "hn",
       "title": "Lode Runner 2099 (now with online vs/coop play)",
       "url": "https://loderunner2099.techpique.com",
-      "score": 46,
-      "comments": 14,
+      "score": 72,
+      "comments": 26,
       "author": "indigodaddy",
       "tags": [],
       "date": "2026-12-20T17:41:43+00:00"
@@ -177,8 +247,8 @@
       "source": "hn",
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
-      "score": 1309,
-      "comments": 564,
+      "score": 1394,
+      "comments": 602,
       "author": "ashbreaker",
       "tags": [],
       "date": "2026-12-20T12:37:23+00:00"
@@ -223,8 +293,8 @@
       "source": "hn",
       "title": "40C3 – Schedule Calendar",
       "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "score": 197,
-      "comments": 35,
+      "score": 225,
+      "comments": 40,
       "author": "qwertox",
       "tags": [],
       "date": "2026-12-20T10:20:00+00:00"
@@ -298,8 +368,8 @@
       "source": "hn",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 514,
-      "comments": 132,
+      "score": 545,
+      "comments": 140,
       "author": "colinmcd",
       "tags": [],
       "date": "2026-12-20T07:48:49+00:00"
@@ -481,8 +551,8 @@
       "source": "hn",
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 321,
-      "comments": 249,
+      "score": 377,
+      "comments": 280,
       "author": "aghuang",
       "tags": [],
       "date": "2026-12-20T00:59:15+00:00"
@@ -499,19 +569,6 @@
         "Qiita"
       ],
       "date": "2026-12-20T09:00:17+09:00"
-    },
-    {
-      "id": "qiita-0d021e734d",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "［構成図と比較表で見る］Bedrock AgentCoreで動くAIエージェントのセキュリティ機能のまとめ",
-      "url": "https://qiita.com/j2-yano/items/41da4a4b2ed1740de097?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "j2-yano",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T08:57:32+09:00"
     },
     {
       "id": "qiita-e52d2f7530",
@@ -1502,11 +1559,22 @@
       "source": "hn",
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 266,
-      "comments": 33,
+      "score": 349,
+      "comments": 45,
       "author": "ModelForge",
       "tags": [],
       "date": "2026-12-18T14:51:24+00:00"
+    },
+    {
+      "id": "hn-50952125",
+      "source": "hn",
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+      "score": 46,
+      "comments": 31,
+      "author": "msuvakov",
+      "tags": [],
+      "date": "2026-12-18T14:41:45+00:00"
     },
     {
       "id": "hn-50951802",
@@ -1570,8 +1638,8 @@
       "source": "hn",
       "title": "What Cosmic Ray Damage Does to Cameras in Space",
       "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
-      "score": 5,
-      "comments": 2,
+      "score": 35,
+      "comments": 12,
       "author": "bookofjoe",
       "tags": [],
       "date": "2026-12-18T13:48:10+00:00"
@@ -1689,6 +1757,17 @@
       "author": "jaequery",
       "tags": [],
       "date": "2026-12-18T08:48:20+00:00"
+    },
+    {
+      "id": "hn-50948672",
+      "source": "hn",
+      "title": "Pattern Matching for C++29",
+      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+      "score": 11,
+      "comments": 0,
+      "author": "matt_d",
+      "tags": [],
+      "date": "2026-12-18T08:48:03+00:00"
     },
     {
       "id": "qiita-bd638ee7a4",
@@ -1982,8 +2061,8 @@
       "source": "hn",
       "title": "We Still Need to Memorise",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 286,
-      "comments": 107,
+      "score": 309,
+      "comments": 116,
       "author": "cauliflower99",
       "tags": [],
       "date": "2026-12-18T00:31:00+00:00"
@@ -2317,8 +2396,8 @@
       "source": "hn",
       "title": "Rome: Rise and Fall – A new C64 strategy game",
       "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "score": 168,
-      "comments": 57,
+      "score": 190,
+      "comments": 63,
       "author": "ibobev",
       "tags": [],
       "date": "2026-12-17T15:51:17+00:00"
@@ -2440,8 +2519,8 @@
       "source": "hn",
       "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
       "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "score": 73,
-      "comments": 17,
+      "score": 144,
+      "comments": 50,
       "author": "surprisetalk",
       "tags": [],
       "date": "2026-12-17T14:00:17+00:00"
@@ -5226,87 +5305,6 @@
       "date": "2026-12-13T12:47:44+00:00"
     },
     {
-      "id": "hn-50875702",
-      "source": "hn",
-      "title": "Apple's password reset is offline with error 503",
-      "url": "https://iforgot.apple.com/",
-      "score": 265,
-      "comments": 129,
-      "author": "sandebert",
-      "tags": [],
-      "date": "2026-12-13T12:37:27+00:00"
-    },
-    {
-      "id": "hn-50875205",
-      "source": "hn",
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "score": 161,
-      "comments": 64,
-      "author": "giuliomagnifico",
-      "tags": [],
-      "date": "2026-12-13T11:30:43+00:00"
-    },
-    {
-      "id": "hn-50874877",
-      "source": "hn",
-      "title": "Mapping my living room with a toy drone",
-      "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
-      "score": 14,
-      "comments": 3,
-      "author": "Marlinski",
-      "tags": [],
-      "date": "2026-12-13T10:48:16+00:00"
-    },
-    {
-      "id": "hn-50874752",
-      "source": "hn",
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 447,
-      "comments": 245,
-      "author": "hubraumhugo",
-      "tags": [],
-      "date": "2026-12-13T10:33:27+00:00"
-    },
-    {
-      "id": "qiita-1e08cb7484",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Entra ID は1テナントが基本 ー テナント設計のベストプラクティス（One Entra ID）",
-      "url": "https://qiita.com/katohiro_fi/items/30fd5a300aa1e9e2d3d0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "katohiro_fi",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T19:27:12+09:00"
-    },
-    {
-      "id": "qiita-3772252dc1",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Elixir / Phoenix でパスキー実装してみる",
-      "url": "https://qiita.com/koyo-miyamura/items/460ba816236e84330c18?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "koyo-miyamura",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-13T19:08:19+09:00"
-    },
-    {
-      "id": "hn-50874099",
-      "source": "hn",
-      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "score": 55,
-      "comments": 0,
-      "author": "f00dball",
-      "tags": [],
-      "date": "2026-12-13T08:54:24+00:00"
-    },
-    {
       "id": "ctf-5250771",
       "source": "project",
       "proj_category": "CTF",
@@ -5503,6 +5501,32 @@
       "date": "2023-05-23T17:06:23Z"
     },
     {
+      "id": "zenn-c8c6d8e105",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "AIによる投資戦略量産から1年、次のテーマは「メタゲームを攻略せよ！！！」になる",
+      "url": "https://zenn.dev/gamella/articles/f10ffdd5f15d70",
+      "score": null,
+      "author": "Tomoya Kitayama | AlpacaTech",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 20 Dec 2026 13:58:25 GMT"
+    },
+    {
+      "id": "zenn-a083cf9360",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "AI-DLC 2.12 で複数リポジトリをチームで分担する",
+      "url": "https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli",
+      "score": null,
+      "author": "Yoshitaka Kawaji",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 20 Dec 2026 12:35:24 GMT"
+    },
+    {
       "id": "zenn-3337aa53d9",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5514,6 +5538,19 @@
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT"
+    },
+    {
+      "id": "zenn-276af8d7cb",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "Lindera による日本語係り受け解析と、全文検索・テキストマイニングへの応用",
+      "url": "https://zenn.dev/mosuka/articles/4a8164d318c70c",
+      "score": null,
+      "author": "mosuka",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 21:00:06 GMT"
     },
     {
       "id": "zenn-d1b2dded85",
@@ -5568,19 +5605,6 @@
       "date": "Sat, 19 Dec 2026 11:41:33 GMT"
     },
     {
-      "id": "zenn-25139d6ecd",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
-      "url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
-      "score": null,
-      "author": "福成毅",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 08:19:55 GMT"
-    },
-    {
       "id": "zenn-147811fe99",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5605,19 +5629,6 @@
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 04:40:12 GMT"
-    },
-    {
-      "id": "zenn-66ebebd60e",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "Raspberry Pi Pico の動かし方",
-      "url": "https://zenn.dev/megeton/articles/c534f700abf98d",
-      "score": null,
-      "author": "megeton",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 04:32:55 GMT"
     },
     {
       "id": "zenn-8776588c94",
@@ -5722,19 +5733,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT"
-    },
-    {
-      "id": "zenn-f53e702afb",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-      "score": null,
-      "author": "ゆっきー。",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 01:46:27 GMT"
     },
     {
       "id": "zenn-9765c4480e",

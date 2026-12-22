@@ -1,14 +1,137 @@
 {
-  "updated_at": "2026-12-22T15:13:24.218807+00:00",
+  "updated_at": "2026-12-22T20:57:52.262549+00:00",
   "count": 500,
   "items": [
     {
+      "id": "hn-51013015",
+      "source": "hn",
+      "title": "Blood – Programming Language",
+      "url": "https://github.com/anomalyco/blood",
+      "score": 32,
+      "comments": 7,
+      "author": "closetheloopdev",
+      "tags": [],
+      "date": "2026-12-22T20:37:35+00:00"
+    },
+    {
+      "id": "hn-51012951",
+      "source": "hn",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 57,
+      "comments": 13,
+      "author": "Seattle3503",
+      "tags": [],
+      "date": "2026-12-22T20:33:31+00:00"
+    },
+    {
+      "id": "hn-51012902",
+      "source": "hn",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "score": 14,
+      "comments": 0,
+      "author": "angry_octet",
+      "tags": [],
+      "date": "2026-12-22T20:30:35+00:00"
+    },
+    {
+      "id": "hn-51012335",
+      "source": "hn",
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "score": 48,
+      "comments": 18,
+      "author": "madars",
+      "tags": [],
+      "date": "2026-12-22T19:56:29+00:00"
+    },
+    {
+      "id": "hn-51012156",
+      "source": "hn",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 334,
+      "comments": 114,
+      "author": "iamronaldo",
+      "tags": [],
+      "date": "2026-12-22T19:46:26+00:00"
+    },
+    {
+      "id": "hn-51011417",
+      "source": "hn",
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "url": "https://github.com/lone-lang/lone",
+      "score": 24,
+      "comments": 5,
+      "author": "matheusmoreira",
+      "tags": [],
+      "date": "2026-12-22T18:58:47+00:00"
+    },
+    {
+      "id": "hn-51009951",
+      "source": "hn",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "score": 524,
+      "comments": 245,
+      "author": "borisjabes",
+      "tags": [],
+      "date": "2026-12-22T17:21:32+00:00"
+    },
+    {
+      "id": "hn-51009503",
+      "source": "hn",
+      "title": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "score": 106,
+      "comments": 21,
+      "author": "joshsny",
+      "tags": [],
+      "date": "2026-12-22T16:53:20+00:00"
+    },
+    {
+      "id": "hn-51009012",
+      "source": "hn",
+      "title": "W3C Security incident of 19–20 December 2026",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "score": 70,
+      "comments": 11,
+      "author": "mooreds",
+      "tags": [],
+      "date": "2026-12-22T16:23:26+00:00"
+    },
+    {
+      "id": "qiita-48db84ea08",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト",
+      "url": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "lychee1223_Lab",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-23T01:23:21+09:00"
+    },
+    {
+      "id": "hn-51008586",
+      "source": "hn",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 984,
+      "comments": 200,
+      "author": "notfried",
+      "tags": [],
+      "date": "2026-12-22T15:58:09+00:00"
+    },
+    {
       "id": "hn-51006911",
       "source": "hn",
-      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "title": "Endometriosis: A cancer-like phenomenon",
       "url": "https://www.intechopen.com/chapters/1241764",
-      "score": 114,
-      "comments": 19,
+      "score": 423,
+      "comments": 128,
       "author": "Topfi",
       "tags": [],
       "date": "2026-12-22T14:08:25+00:00"
@@ -18,8 +141,8 @@
       "source": "hn",
       "title": "Linux on Apple Silicon M1-M6",
       "url": "https://aurorasilicon.org/",
-      "score": 171,
-      "comments": 87,
+      "score": 622,
+      "comments": 513,
       "author": "jgoyvaerts",
       "tags": [],
       "date": "2026-12-22T13:38:26+00:00"
@@ -29,8 +152,8 @@
       "source": "hn",
       "title": "OpenWrt 25.12.7 fixes critical vulnerability",
       "url": "https://lwn.net/Articles/1115634/",
-      "score": 17,
-      "comments": 2,
+      "score": 137,
+      "comments": 68,
       "author": "trelane",
       "tags": [],
       "date": "2026-12-22T13:37:05+00:00",
@@ -52,8 +175,8 @@
       "source": "hn",
       "title": "Bosch launches official heat pump APIs for local and remote access",
       "url": "https://developer.bosch-homecomfortgroup.com/",
-      "score": 192,
-      "comments": 98,
+      "score": 409,
+      "comments": 223,
       "author": "n03dic0de3",
       "tags": [],
       "date": "2026-12-22T11:36:06+00:00"
@@ -94,15 +217,41 @@
       "date": "2026-12-22T07:32:58+00:00"
     },
     {
+      "id": "qiita-1a7714740b",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "AIギャルが毎週AWSニュースを実況する全自動パイプライン",
+      "url": "https://qiita.com/kikuziro/items/e887fd2ecf3ed94f87b8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "kikuziro",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T16:12:06+09:00"
+    },
+    {
       "id": "hn-51002442",
       "source": "hn",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1217,
-      "comments": 343,
+      "score": 1621,
+      "comments": 489,
       "author": "hoodied",
       "tags": [],
       "date": "2026-12-22T06:05:14+00:00"
+    },
+    {
+      "id": "qiita-02043e0087",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【New Relic】わざと暴走させたBedrockに4分で気づけた！直すとコストは約91%減",
+      "url": "https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "KyoyaNishida",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T14:53:32+09:00"
     },
     {
       "id": "hn-51002321",
@@ -151,6 +300,17 @@
       "date": "2026-12-22T03:39:25+00:00"
     },
     {
+      "id": "hn-51001305",
+      "source": "hn",
+      "title": "Can an indoor antenna hear shooting stars?",
+      "url": "https://eirvane.com/meteores/en/",
+      "score": 24,
+      "comments": 3,
+      "author": "kristianpaul",
+      "tags": [],
+      "date": "2026-12-22T03:17:04+00:00"
+    },
+    {
       "id": "hn-51000839",
       "source": "hn",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
@@ -184,6 +344,17 @@
         "Qiita"
       ],
       "date": "2026-12-22T10:49:54+09:00"
+    },
+    {
+      "id": "hn-51000559",
+      "source": "hn",
+      "title": "Bike Around NYC",
+      "url": "https://bikenyc.netlify.app/",
+      "score": 64,
+      "comments": 22,
+      "author": "madars",
+      "tags": [],
+      "date": "2026-12-22T01:48:30+00:00"
     },
     {
       "id": "qiita-d92e56e340",
@@ -223,6 +394,32 @@
       "date": "2026-12-22T00:48:53+00:00"
     },
     {
+      "id": "qiita-9e921d0e75",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "AI コードレビューの一回当たりのトークンコストを約25%削減した話",
+      "url": "https://qiita.com/takumus21/items/25dca09bf4e81ef85505?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "takumus21",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T09:44:40+09:00"
+    },
+    {
+      "id": "qiita-5ac8cb508e",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "量子クラウドって実際どうなの？第8の発見：素早く量子リソースを活用するという視点がある",
+      "url": "https://qiita.com/imh1104/items/6e5121af7b187b1bd908?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "imh1104",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T09:31:02+09:00"
+    },
+    {
       "id": "hn-50999769",
       "source": "hn",
       "title": "We are entering the software singularity",
@@ -246,6 +443,19 @@
       ],
       "date": "2026-12-22T09:17:43+09:00",
       "severity": "high"
+    },
+    {
+      "id": "qiita-039ae08cb1",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【Oracle】新人エンジニアがData PumpのNETWORK_LINKを触ってみた",
+      "url": "https://qiita.com/haruta_r/items/52991976066e8aca84f5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "haruta_r",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T09:14:20+09:00"
     },
     {
       "id": "hn-50999634",
@@ -304,6 +514,19 @@
       "severity": "medium"
     },
     {
+      "id": "qiita-97020fab50",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "なんで賞が取れないんだろうと悩んでいる人へ。技術だけじゃないハッカソンの戦い方",
+      "url": "https://qiita.com/Cashew/items/78c6a75efd2ff3e61bf4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "Cashew",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T08:14:24+09:00"
+    },
+    {
       "id": "hn-50998800",
       "source": "hn",
       "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
@@ -313,6 +536,31 @@
       "author": "aburan28",
       "tags": [],
       "date": "2026-12-21T22:56:11+00:00"
+    },
+    {
+      "id": "qiita-9dc9e968c0",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "100切りを目指すゴルファーが、AIと対話してスイングチェックツールを自作してみた",
+      "url": "https://qiita.com/mtakada00/items/f4d36a01f4b69458333a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "mtakada00",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T07:13:25+09:00"
+    },
+    {
+      "id": "hn-50998293",
+      "source": "hn",
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "score": 80,
+      "comments": 6,
+      "author": "hn_acker",
+      "tags": [],
+      "date": "2026-12-21T22:11:36+00:00",
+      "severity": "medium"
     },
     {
       "id": "qiita-8798903ec1",
@@ -326,6 +574,19 @@
         "Qiita"
       ],
       "date": "2026-12-22T07:07:22+09:00"
+    },
+    {
+      "id": "qiita-2f9358e828",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【海外】知らない技術と慣れない英語のなかで、日本での経験が意外と役立った話",
+      "url": "https://qiita.com/dsol_rsato/items/0bccbbabfe33ac1c52aa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "dsol_rsato",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T07:04:58+09:00"
     },
     {
       "id": "qiita-f93b3840de",
@@ -925,6 +1186,17 @@
       "date": "2026-12-21T10:07:24+09:00"
     },
     {
+      "id": "hn-50983819",
+      "source": "hn",
+      "title": "Chicago's last manual public elevators retire",
+      "url": "https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/",
+      "score": 32,
+      "comments": 12,
+      "author": "toomuchtodo",
+      "tags": [],
+      "date": "2026-12-21T01:00:39+00:00"
+    },
+    {
       "id": "hn-50983734",
       "source": "hn",
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
@@ -1345,10 +1617,10 @@
     {
       "id": "hn-50975459",
       "source": "hn",
-      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
       "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "score": 7,
-      "comments": 0,
+      "score": 173,
+      "comments": 95,
       "author": "ksec",
       "tags": [],
       "date": "2026-12-20T10:44:30+00:00"
@@ -4995,282 +5267,6 @@
       "date": "2026-12-16T19:10:07+09:00"
     },
     {
-      "id": "qiita-5dd609a29b",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "インフラ運用の煩雑なテキスト業務を仕組み化する構造化プロンプト2選",
-      "url": "https://qiita.com/kshy2384/items/fe271945651474252b40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "kshy2384",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T19:04:56+09:00"
-    },
-    {
-      "id": "qiita-c74c2ee8f9",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "【AWS Emulator】本番の上限を13個ぶつけたら、優秀すぎて逆に1個だけ気になった",
-      "url": "https://qiita.com/k-matsu516/items/a5c1637c7183697b99d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "k-matsu516",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T18:43:40+09:00"
-    },
-    {
-      "id": "hn-50916991",
-      "source": "hn",
-      "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
-      "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
-      "score": 10,
-      "comments": 4,
-      "author": "VaheALEX",
-      "tags": [],
-      "date": "2026-12-16T09:33:29+00:00"
-    },
-    {
-      "id": "hn-50916849",
-      "source": "hn",
-      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-      "score": 115,
-      "comments": 67,
-      "author": "nephihaha",
-      "tags": [],
-      "date": "2026-12-16T09:09:48+00:00"
-    },
-    {
-      "id": "qiita-3bf447704d",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "BigQuery の AI 関数 後半！意味検索・売上予測・要因分析まで SQL だけで【Google Cloud で業務効率化】",
-      "url": "https://qiita.com/harunatotsuka/items/4f497c1df4499afa66ae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "harunatotsuka",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T16:33:40+09:00"
-    },
-    {
-      "id": "qiita-8ee9eb382a",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "BigQuery の AI 関数を GA 版もプレビュー版も含めて一気に紹介！前半【Google Cloud で業務効率化】",
-      "url": "https://qiita.com/harunatotsuka/items/7abae91a860267a8ec0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "harunatotsuka",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T16:13:48+09:00"
-    },
-    {
-      "id": "hn-50915620",
-      "source": "hn",
-      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
-      "score": 47,
-      "comments": 10,
-      "author": "_Microft",
-      "tags": [],
-      "date": "2026-12-16T06:12:51+00:00"
-    },
-    {
-      "id": "hn-50915267",
-      "source": "hn",
-      "title": "PureDarwin 2026.12: A Fresh Start",
-      "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
-      "score": 90,
-      "comments": 15,
-      "author": "nateb2022",
-      "tags": [],
-      "date": "2026-12-16T05:21:34+00:00"
-    },
-    {
-      "id": "hn-50915069",
-      "source": "hn",
-      "title": "I figured out how to handle cell phones in my classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "score": 430,
-      "comments": 333,
-      "author": "SLHamlet",
-      "tags": [],
-      "date": "2026-12-16T04:54:00+00:00"
-    },
-    {
-      "id": "qiita-85b83fac36",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "SlackでNew Relic Autopilotに朝ごはんを覚えてもらった話 🍚",
-      "url": "https://qiita.com/seamoooooo/items/d721661300dcb8b5c0e1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "seamoooooo",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T13:36:46+09:00"
-    },
-    {
-      "id": "qiita-8f265b0fa3",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "今すぐLeanを使ってください",
-      "url": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "grandchildrice",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T13:21:51+09:00"
-    },
-    {
-      "id": "qiita-30b7ad3fa1",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "AI駆動開発は、経験の浅いエンジニアにとって「優しい敵」となりえる。",
-      "url": "https://qiita.com/DXO-Miyoshi/items/829a7c52addf606974f4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "DXO-Miyoshi",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T12:51:42+09:00"
-    },
-    {
-      "id": "hn-50914594",
-      "source": "hn",
-      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "score": 144,
-      "comments": 45,
-      "author": "vedanshbhartia",
-      "tags": [],
-      "date": "2026-12-16T03:48:24+00:00"
-    },
-    {
-      "id": "hn-50914441",
-      "source": "hn",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 284,
-      "comments": 195,
-      "author": "notfried",
-      "tags": [],
-      "date": "2026-12-16T03:26:39+00:00"
-    },
-    {
-      "id": "qiita-1ab9c26261",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "C++ コンパイル時ワンタイムパスワード認証　〜#embed で遊ぶ〜",
-      "url": "https://qiita.com/Raclamusi/items/907d027e27948908ca64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Raclamusi",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T12:17:37+09:00"
-    },
-    {
-      "id": "hn-50914222",
-      "source": "hn",
-      "title": "1970s Houseplants",
-      "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
-      "score": 81,
-      "comments": 30,
-      "author": "techteach00",
-      "tags": [],
-      "date": "2026-12-16T02:56:19+00:00"
-    },
-    {
-      "id": "qiita-0929f67686",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "大量データを作成する際の備忘録",
-      "url": "https://qiita.com/oda-yu/items/7a52ac00d727aae4f4e7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "oda-yu",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T11:08:18+09:00"
-    },
-    {
-      "id": "hn-50913660",
-      "source": "hn",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "score": 154,
-      "comments": 76,
-      "author": "fzliu",
-      "tags": [],
-      "date": "2026-12-16T01:42:12+00:00"
-    },
-    {
-      "id": "hn-50913514",
-      "source": "hn",
-      "title": "Paper Simulation for Robotics",
-      "url": "https://github.com/leanmcp/papersolver",
-      "score": 9,
-      "comments": 0,
-      "author": "dheerajmp",
-      "tags": [],
-      "date": "2026-12-16T01:26:33+00:00"
-    },
-    {
-      "id": "qiita-197223dcf6",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Stable Diffusion XLとComfyUIでローカル上簡単に画像を生成しましょう。",
-      "url": "https://qiita.com/Duk/items/59b15af3803c17410208?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Duk",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T10:03:45+09:00"
-    },
-    {
-      "id": "hn-50913292",
-      "source": "hn",
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "score": 10,
-      "comments": 2,
-      "author": "jonbaer",
-      "tags": [],
-      "date": "2026-12-16T01:02:34+00:00"
-    },
-    {
-      "id": "hn-50913048",
-      "source": "hn",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 904,
-      "comments": 310,
-      "author": "blueSky1989",
-      "tags": [],
-      "date": "2026-12-16T00:36:57+00:00",
-      "severity": "critical"
-    },
-    {
-      "id": "qiita-de102a0d93",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Implem.Pleasanter.Manualについて",
-      "url": "https://qiita.com/hmine-implem/items/0abc1ef961df4160a219?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "hmine-implem",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T09:32:48+09:00"
-    },
-    {
       "id": "ctf-5265534",
       "source": "project",
       "proj_category": "CTF",
@@ -5481,6 +5477,32 @@
       "date": "2023-05-23T17:06:23Z"
     },
     {
+      "id": "zenn-b8b74d7de1",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "さようならRails",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "score": null,
+      "author": "iototaku",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 09:10:40 GMT"
+    },
+    {
+      "id": "zenn-b77c29fc82",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた",
+      "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
+      "score": null,
+      "author": "yazaki0211",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 09:00:06 GMT"
+    },
+    {
       "id": "zenn-17495c42f2",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5505,6 +5527,32 @@
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 03:05:48 GMT"
+    },
+    {
+      "id": "zenn-245addc5f8",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
+      "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
+      "score": null,
+      "author": "kentaro ishida",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT"
+    },
+    {
+      "id": "zenn-15e1875f0f",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "越境が大事っぽいけどむずい",
+      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "score": null,
+      "author": "kim_lvgs",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT"
     },
     {
       "id": "zenn-53ff3d5312",
@@ -5559,19 +5607,6 @@
       "date": "Tue, 22 Dec 2026 01:45:56 GMT"
     },
     {
-      "id": "zenn-abc8a4f200",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "3Dプリンタで、来年は現実にデプロイしよう",
-      "url": "https://zenn.dev/lincwell_inc/articles/019bb18317f9d6",
-      "score": null,
-      "author": "iwaide",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:09 GMT"
-    },
-    {
       "id": "zenn-a17acf9a83",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5622,19 +5657,6 @@
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 12:30:05 GMT"
-    },
-    {
-      "id": "zenn-2bf3ab7815",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
-      "url": "https://zenn.dev/tanukiring/articles/80e320929ca19a",
-      "score": null,
-      "author": "たぬきりん堂",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 09:18:55 GMT"
     },
     {
       "id": "zenn-a2fca04f82",
@@ -5703,19 +5725,6 @@
       "date": "Sat, 19 Dec 2026 14:50:47 GMT"
     },
     {
-      "id": "zenn-230daca98b",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "VPNをプロトコルレベルで理解する",
-      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
-      "score": null,
-      "author": "GoRuGoo",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 15:00:05 GMT"
-    },
-    {
       "id": "zenn-653dadbde6",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5727,19 +5736,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT"
-    },
-    {
-      "id": "zenn-094b6f34a6",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
-      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": null,
-      "author": "yutake27",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 08:03:09 GMT"
     },
     {
       "id": "edb-26c47de06a",

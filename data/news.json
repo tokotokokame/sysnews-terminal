@@ -1,14 +1,126 @@
 {
-  "updated_at": "2026-12-22T20:57:52.262549+00:00",
+  "updated_at": "2026-12-23T01:10:24.280609+00:00",
   "count": 500,
   "items": [
     {
+      "id": "hn-51016339",
+      "source": "hn",
+      "title": "letting go of an identity",
+      "url": "https://jaronpate.com/writing/2026/letting-go",
+      "score": 28,
+      "comments": 11,
+      "author": "jaronp",
+      "tags": [],
+      "date": "2026-12-23T00:22:09+00:00"
+    },
+    {
+      "id": "hn-51016262",
+      "source": "hn",
+      "title": "What made Bell Labs special? (2012) [pdf]",
+      "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+      "score": 13,
+      "comments": 8,
+      "author": "peter_d_sherman",
+      "tags": [],
+      "date": "2026-12-23T00:16:32+00:00"
+    },
+    {
+      "id": "hn-51016173",
+      "source": "hn",
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "score": 37,
+      "comments": 1,
+      "author": "unpredict",
+      "tags": [],
+      "date": "2026-12-23T00:08:06+00:00"
+    },
+    {
+      "id": "hn-51016158",
+      "source": "hn",
+      "title": "I love you, William Morris",
+      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "score": 18,
+      "comments": 2,
+      "author": "flimp",
+      "tags": [],
+      "date": "2026-12-23T00:06:52+00:00"
+    },
+    {
+      "id": "hn-51015578",
+      "source": "hn",
+      "title": "Insectothopter, a tiny robot from the 70s by the CIA",
+      "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+      "score": 25,
+      "comments": 10,
+      "author": "asxndu",
+      "tags": [],
+      "date": "2026-12-22T23:19:13+00:00"
+    },
+    {
+      "id": "hn-51015197",
+      "source": "hn",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
+      "score": 65,
+      "comments": 17,
+      "author": "ENadyr",
+      "tags": [],
+      "date": "2026-12-22T22:48:24+00:00"
+    },
+    {
+      "id": "hn-51015090",
+      "source": "hn",
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "score": 42,
+      "comments": 7,
+      "author": "Philpax",
+      "tags": [],
+      "date": "2026-12-22T22:40:46+00:00",
+      "severity": "medium"
+    },
+    {
+      "id": "hn-51015022",
+      "source": "hn",
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "score": 32,
+      "comments": 3,
+      "author": "erulabs",
+      "tags": [],
+      "date": "2026-12-22T22:36:08+00:00",
+      "severity": "critical"
+    },
+    {
+      "id": "hn-51014479",
+      "source": "hn",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "score": 128,
+      "comments": 31,
+      "author": "perks_12",
+      "tags": [],
+      "date": "2026-12-22T22:02:33+00:00"
+    },
+    {
+      "id": "hn-51014069",
+      "source": "hn",
+      "title": "BOOX Picco",
+      "url": "https://shop.boox.com/products/picco",
+      "score": 55,
+      "comments": 43,
+      "author": "tosh",
+      "tags": [],
+      "date": "2026-12-22T21:37:04+00:00"
+    },
+    {
       "id": "hn-51013015",
       "source": "hn",
-      "title": "Blood – Programming Language",
+      "title": "The Blood programming language",
       "url": "https://github.com/anomalyco/blood",
-      "score": 32,
-      "comments": 7,
+      "score": 303,
+      "comments": 149,
       "author": "closetheloopdev",
       "tags": [],
       "date": "2026-12-22T20:37:35+00:00"
@@ -18,8 +130,8 @@
       "source": "hn",
       "title": "OpenRouter Introduces \"Verified ZDR\"",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 57,
-      "comments": 13,
+      "score": 328,
+      "comments": 146,
       "author": "Seattle3503",
       "tags": [],
       "date": "2026-12-22T20:33:31+00:00"
@@ -29,8 +141,8 @@
       "source": "hn",
       "title": "My challenge to everyone making TLA+ model checkers",
       "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "score": 14,
-      "comments": 0,
+      "score": 80,
+      "comments": 10,
       "author": "angry_octet",
       "tags": [],
       "date": "2026-12-22T20:30:35+00:00"
@@ -40,19 +152,30 @@
       "source": "hn",
       "title": "Anthropic's Crypto-Notes",
       "url": "https://github.com/anthropics/crypto-notes",
-      "score": 48,
-      "comments": 18,
+      "score": 145,
+      "comments": 61,
       "author": "madars",
       "tags": [],
       "date": "2026-12-22T19:56:29+00:00"
+    },
+    {
+      "id": "hn-51012173",
+      "source": "hn",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "score": 232,
+      "comments": 88,
+      "author": "xnx",
+      "tags": [],
+      "date": "2026-12-22T19:47:35+00:00"
     },
     {
       "id": "hn-51012156",
       "source": "hn",
       "title": "Starship Caught",
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 334,
-      "comments": 114,
+      "score": 950,
+      "comments": 536,
       "author": "iamronaldo",
       "tags": [],
       "date": "2026-12-22T19:46:26+00:00"
@@ -119,8 +242,8 @@
       "source": "hn",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 984,
-      "comments": 200,
+      "score": 1273,
+      "comments": 258,
       "author": "notfried",
       "tags": [],
       "date": "2026-12-22T15:58:09+00:00"
@@ -130,8 +253,8 @@
       "source": "hn",
       "title": "Endometriosis: A cancer-like phenomenon",
       "url": "https://www.intechopen.com/chapters/1241764",
-      "score": 423,
-      "comments": 128,
+      "score": 486,
+      "comments": 160,
       "author": "Topfi",
       "tags": [],
       "date": "2026-12-22T14:08:25+00:00"
@@ -141,8 +264,8 @@
       "source": "hn",
       "title": "Linux on Apple Silicon M1-M6",
       "url": "https://aurorasilicon.org/",
-      "score": 622,
-      "comments": 513,
+      "score": 738,
+      "comments": 628,
       "author": "jgoyvaerts",
       "tags": [],
       "date": "2026-12-22T13:38:26+00:00"
@@ -175,8 +298,8 @@
       "source": "hn",
       "title": "Bosch launches official heat pump APIs for local and remote access",
       "url": "https://developer.bosch-homecomfortgroup.com/",
-      "score": 409,
-      "comments": 223,
+      "score": 465,
+      "comments": 245,
       "author": "n03dic0de3",
       "tags": [],
       "date": "2026-12-22T11:36:06+00:00"
@@ -239,6 +362,17 @@
       "author": "hoodied",
       "tags": [],
       "date": "2026-12-22T06:05:14+00:00"
+    },
+    {
+      "id": "hn-51002402",
+      "source": "hn",
+      "title": "Melbourne, One Tram Stop at a Time",
+      "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
+      "score": 44,
+      "comments": 6,
+      "author": "HermanMartinus",
+      "tags": [],
+      "date": "2026-12-22T06:00:29+00:00"
     },
     {
       "id": "qiita-02043e0087",
@@ -555,8 +689,8 @@
       "source": "hn",
       "title": "New York governor vetoes threat to the open web",
       "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "score": 80,
-      "comments": 6,
+      "score": 270,
+      "comments": 61,
       "author": "hn_acker",
       "tags": [],
       "date": "2026-12-21T22:11:36+00:00",
@@ -5129,144 +5263,6 @@
       "date": "2026-12-16T14:01:47+00:00"
     },
     {
-      "id": "hn-50919657",
-      "source": "hn",
-      "title": "Solution for Noita's eye messages puzzle",
-      "url": "https://github.com/Amon0x/noita-eyes",
-      "score": 47,
-      "comments": 6,
-      "author": "danso",
-      "tags": [],
-      "date": "2026-12-16T13:52:53+00:00"
-    },
-    {
-      "id": "hn-50919057",
-      "source": "hn",
-      "title": "A cheating scandal at the world stone skimming championship",
-      "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
-      "score": 89,
-      "comments": 20,
-      "author": "filleokus",
-      "tags": [],
-      "date": "2026-12-16T13:05:58+00:00"
-    },
-    {
-      "id": "hn-50918742",
-      "source": "hn",
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
-      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
-      "score": 32,
-      "comments": 1,
-      "author": "surprisetalk",
-      "tags": [],
-      "date": "2026-12-16T12:40:13+00:00"
-    },
-    {
-      "id": "hn-50918356",
-      "source": "hn",
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
-      "score": 255,
-      "comments": 106,
-      "author": "reimertz",
-      "tags": [],
-      "date": "2026-12-16T12:02:30+00:00"
-    },
-    {
-      "id": "hn-50918333",
-      "source": "hn",
-      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-      "url": "https://www.ycombinator.com/companies/truevault",
-      "score": 1,
-      "comments": 0,
-      "author": "jason_wang",
-      "tags": [],
-      "date": "2026-12-16T12:00:12+00:00"
-    },
-    {
-      "id": "hn-50918178",
-      "source": "hn",
-      "title": "ADHD Simulator",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "score": 272,
-      "comments": 154,
-      "author": "chakintosh",
-      "tags": [],
-      "date": "2026-12-16T11:46:09+00:00"
-    },
-    {
-      "id": "qiita-964bea8d82",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Copilot Cowork から Copilot Studio のエージェントをYAMLで評価ループを回してみた",
-      "url": "https://qiita.com/katohiro_fi/items/3a8a06b8f19202e8b641?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "katohiro_fi",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T20:28:54+09:00"
-    },
-    {
-      "id": "hn-50917761",
-      "source": "hn",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "score": 258,
-      "comments": 150,
-      "author": "mbekhit",
-      "tags": [],
-      "date": "2026-12-16T11:02:32+00:00"
-    },
-    {
-      "id": "qiita-6bdb1f66d7",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順",
-      "url": "https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Exastro-community",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T19:31:34+09:00"
-    },
-    {
-      "id": "hn-50917420",
-      "source": "hn",
-      "title": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "score": 27,
-      "comments": 7,
-      "author": "meysamazad",
-      "tags": [],
-      "date": "2026-12-16T10:19:51+00:00"
-    },
-    {
-      "id": "hn-50917360",
-      "source": "hn",
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "score": 418,
-      "comments": 82,
-      "author": "Ericuka",
-      "tags": [],
-      "date": "2026-12-16T10:14:21+00:00"
-    },
-    {
-      "id": "qiita-11a675994f",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "頭に浮かぶのは文章？図？記号？ ― 思考の「データ形式」と変換コストの話",
-      "url": "https://qiita.com/matsuya-mo12/items/f52ddb28d29a7e91e1b7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "matsuya-mo12",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T19:10:07+09:00"
-    },
-    {
       "id": "ctf-5265534",
       "source": "project",
       "proj_category": "CTF",
@@ -5529,19 +5525,6 @@
       "date": "Tue, 22 Dec 2026 03:05:48 GMT"
     },
     {
-      "id": "zenn-245addc5f8",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
-      "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
-      "score": null,
-      "author": "kentaro ishida",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT"
-    },
-    {
       "id": "zenn-15e1875f0f",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5549,6 +5532,19 @@
       "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
       "score": null,
       "author": "kim_lvgs",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT"
+    },
+    {
+      "id": "zenn-245addc5f8",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
+      "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
+      "score": null,
+      "author": "kentaro ishida",
       "tags": [
         "Zenn"
       ],
@@ -5712,6 +5708,19 @@
       "date": "Sat, 19 Dec 2026 22:00:07 GMT"
     },
     {
+      "id": "zenn-01a34955e4",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "AI Agent駆動型数理最適化 ― 数理最適化ライフサイクルの外部操作体系の設計と検証",
+      "url": "https://zenn.dev/bellvine/books/4caa4ea1140334",
+      "score": null,
+      "author": "bellvine",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 16:22:01 GMT"
+    },
+    {
       "id": "zenn-d1b2dded85",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5723,19 +5732,6 @@
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT"
-    },
-    {
-      "id": "zenn-653dadbde6",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
-      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": null,
-      "author": "karamage",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 08:40:17 GMT"
     },
     {
       "id": "edb-26c47de06a",

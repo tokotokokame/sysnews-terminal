@@ -1,17 +1,99 @@
 {
-  "updated_at": "2026-12-24T15:50:06.626153+00:00",
+  "updated_at": "2026-12-24T21:02:16.565378+00:00",
   "count": 500,
   "items": [
     {
+      "id": "hn-51042528",
+      "source": "hn",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "score": 8,
+      "comments": 3,
+      "author": "arjunbajaj",
+      "tags": [],
+      "date": "2026-12-24T20:40:16+00:00"
+    },
+    {
+      "id": "hn-51042083",
+      "source": "hn",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "score": 88,
+      "comments": 29,
+      "author": "zacalot",
+      "tags": [],
+      "date": "2026-12-24T20:02:13+00:00"
+    },
+    {
+      "id": "hn-51041097",
+      "source": "hn",
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "score": 65,
+      "comments": 44,
+      "author": "faresahmed",
+      "tags": [],
+      "date": "2026-12-24T18:33:57+00:00"
+    },
+    {
+      "id": "hn-51041036",
+      "source": "hn",
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "url": "https://github.com/margelo/nitro-ui",
+      "score": 25,
+      "comments": 16,
+      "author": "ksec",
+      "tags": [],
+      "date": "2026-12-24T18:29:22+00:00"
+    },
+    {
+      "id": "hn-51040075",
+      "source": "hn",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "score": 124,
+      "comments": 50,
+      "author": "Jimmc414",
+      "tags": [],
+      "date": "2026-12-24T17:05:01+00:00"
+    },
+    {
+      "id": "ghrel-Pennyw0rth_NetExec-496360057",
+      "source": "project",
+      "proj_category": "Tools",
+      "title": "NetExec v1.6.0 — v1.6.0",
+      "url": "https://github.com/Pennyw0rth/NetExec/releases/tag/v1.6.0",
+      "score": null,
+      "author": "NetExec",
+      "tags": [
+        "NetExec",
+        "Release"
+      ],
+      "date": "2026-12-24T16:40:13Z"
+    },
+    {
       "id": "hn-51039008",
       "source": "hn",
-      "title": "The Hackintosh Is Back",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "score": 3,
-      "comments": 0,
+      "score": 322,
+      "comments": 148,
       "author": "trollied",
       "tags": [],
       "date": "2026-12-24T15:42:51+00:00"
+    },
+    {
+      "id": "qiita-efa7f3cc86",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
+      "url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "shahin0809",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T23:31:27+09:00"
     },
     {
       "id": "hn-51037898",
@@ -34,6 +116,19 @@
       "author": "tosh",
       "tags": [],
       "date": "2026-12-24T13:33:24+00:00"
+    },
+    {
+      "id": "qiita-7252d0e656",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "設計の重要性、むしろ高まっていませんか？",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "IshitaTakeshi",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T22:22:31+09:00"
     },
     {
       "id": "hn-51037202",
@@ -84,8 +179,8 @@
       "source": "hn",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 554,
-      "comments": 335,
+      "score": 965,
+      "comments": 586,
       "author": "theanonymousone",
       "tags": [],
       "date": "2026-12-24T11:33:09+00:00"
@@ -106,8 +201,8 @@
       "source": "hn",
       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "score": 267,
-      "comments": 91,
+      "score": 509,
+      "comments": 934,
       "author": "jacquesm",
       "tags": [],
       "date": "2026-12-24T11:23:22+00:00"
@@ -117,19 +212,30 @@
       "source": "hn",
       "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
       "url": "https://mackgrenfell.com/berlin-wall",
-      "score": 111,
-      "comments": 58,
+      "score": 166,
+      "comments": 76,
       "author": "mektrik",
       "tags": [],
       "date": "2026-12-24T11:07:04+00:00"
+    },
+    {
+      "id": "hn-51035762",
+      "source": "hn",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "score": 37,
+      "comments": 8,
+      "author": "Brajeshwar",
+      "tags": [],
+      "date": "2026-12-24T10:33:33+00:00"
     },
     {
       "id": "hn-51035653",
       "source": "hn",
       "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "score": 117,
-      "comments": 53,
+      "score": 185,
+      "comments": 86,
       "author": "giuliomagnifico",
       "tags": [],
       "date": "2026-12-24T10:20:46+00:00"
@@ -238,6 +344,17 @@
       "date": "2026-12-24T14:12:07+09:00"
     },
     {
+      "id": "hn-51032936",
+      "source": "hn",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "score": 56,
+      "comments": 14,
+      "author": "abixb",
+      "tags": [],
+      "date": "2026-12-24T03:58:11+00:00"
+    },
+    {
       "id": "qiita-586b3dbf64",
       "source": "zennqiita",
       "sub_source": "Qiita",
@@ -286,6 +403,17 @@
       "date": "2026-12-24T00:49:37+00:00"
     },
     {
+      "id": "hn-51031019",
+      "source": "hn",
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+      "score": 28,
+      "comments": 0,
+      "author": "Jimmc414",
+      "tags": [],
+      "date": "2026-12-24T00:09:53+00:00"
+    },
+    {
       "id": "hn-51030873",
       "source": "hn",
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
@@ -308,6 +436,17 @@
       "date": "2026-12-23T23:51:07+00:00"
     },
     {
+      "id": "hn-51030842",
+      "source": "hn",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "score": 77,
+      "comments": 101,
+      "author": "paulpauper",
+      "tags": [],
+      "date": "2026-12-23T23:50:16+00:00"
+    },
+    {
       "id": "hn-51030446",
       "source": "hn",
       "title": "I Stand with ASML",
@@ -328,6 +467,19 @@
       "author": "adrianhon",
       "tags": [],
       "date": "2026-12-23T23:06:06+00:00"
+    },
+    {
+      "id": "qiita-6d50ea6bb1",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "ADK？LangGraph？今さら聞けないAIエージェントのフレームワーク11種を比べてみた【Google Cloud】",
+      "url": "https://qiita.com/na-tamura/items/f5df5b80a3ecc6fce4f4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "na-tamura",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T07:32:14+09:00"
     },
     {
       "id": "hn-51029680",
@@ -367,6 +519,19 @@
       "date": "2026-12-24T07:07:50+09:00"
     },
     {
+      "id": "qiita-e94ffd61df",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "異なるマルチキャストIPなのにMACアドレスが同じ？ CMLでスイッチの転送を確認してみた",
+      "url": "https://qiita.com/dahina_cisco/items/33518d951c828d2eb011?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "dahina_cisco",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T07:07:47+09:00"
+    },
+    {
       "id": "qiita-96abff87dd",
       "source": "zennqiita",
       "sub_source": "Qiita",
@@ -391,6 +556,19 @@
         "Qiita"
       ],
       "date": "2026-12-24T07:04:44+09:00"
+    },
+    {
+      "id": "qiita-4083fb1fba",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "ネットワークエンジニアの皆さん、自分のPCからAIにラボ機器を触らせてみませんか？",
+      "url": "https://qiita.com/eiuemura/items/ddc3a353a322afc380f7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "eiuemura",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T07:03:05+09:00"
     },
     {
       "id": "hn-51029408",
@@ -472,6 +650,17 @@
       "date": "2026-12-23T20:41:53+00:00"
     },
     {
+      "id": "hn-51028540",
+      "source": "hn",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "score": 90,
+      "comments": 52,
+      "author": "adammiribyan",
+      "tags": [],
+      "date": "2026-12-23T20:34:29+00:00"
+    },
+    {
       "id": "hn-51028154",
       "source": "hn",
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
@@ -503,6 +692,18 @@
       "author": "magoghm",
       "tags": [],
       "date": "2026-12-23T19:21:30+00:00"
+    },
+    {
+      "id": "hn-51027595",
+      "source": "hn",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 509,
+      "comments": 214,
+      "author": "jorispeeters",
+      "tags": [],
+      "date": "2026-12-23T19:17:45+00:00",
+      "severity": "critical"
     },
     {
       "id": "hn-51026488",
@@ -542,8 +743,8 @@
       "source": "hn",
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 1223,
-      "comments": 160,
+      "score": 1296,
+      "comments": 163,
       "author": "samwho",
       "tags": [],
       "date": "2026-12-23T17:13:48+00:00"
@@ -826,6 +1027,17 @@
       "date": "2026-12-23T07:10:24+00:00"
     },
     {
+      "id": "hn-51019439",
+      "source": "hn",
+      "title": "How Paul Dirac Discovered His Famous Equation",
+      "url": "https://physicsespresso.substack.com/p/how-paul-dirac-discovered-his-famous",
+      "score": 29,
+      "comments": 2,
+      "author": "thunderbong",
+      "tags": [],
+      "date": "2026-12-23T07:04:44+00:00"
+    },
+    {
       "id": "hn-51019417",
       "source": "hn",
       "title": "Using GitHub from IPv6-only hosts",
@@ -933,6 +1145,17 @@
       "date": "2026-12-23T13:53:21+09:00"
     },
     {
+      "id": "hn-51018510",
+      "source": "hn",
+      "title": "Einstein and Gödel, Reversed",
+      "url": "https://mikecaulfield.substack.com/p/einstein-and-godel-reversed",
+      "score": 27,
+      "comments": 4,
+      "author": "cjlm",
+      "tags": [],
+      "date": "2026-12-23T04:50:36+00:00"
+    },
+    {
       "id": "qiita-febaac8092",
       "source": "zennqiita",
       "sub_source": "Qiita",
@@ -977,6 +1200,19 @@
       "author": "gmays",
       "tags": [],
       "date": "2026-12-23T02:59:09+00:00"
+    },
+    {
+      "id": "qiita-fed3bd3a10",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "IXIAとCalnex Paragon-Xは何を測っている？Ciscoルーターと学ぶネットワーク測定器入門",
+      "url": "https://qiita.com/yumin4141/items/8195e42d9a526d2656c4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "yumin4141",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-23T11:54:29+09:00"
     },
     {
       "id": "hn-51016958",
@@ -1081,6 +1317,17 @@
         "Qiita"
       ],
       "date": "2026-12-23T08:22:47+09:00"
+    },
+    {
+      "id": "hn-51015581",
+      "source": "hn",
+      "title": "Anatomy of a Shakespeare Discovery",
+      "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+      "score": 30,
+      "comments": 8,
+      "author": "benbreen",
+      "tags": [],
+      "date": "2026-12-22T23:19:21+00:00"
     },
     {
       "id": "hn-51015578",
@@ -1366,6 +1613,17 @@
       "severity": "critical"
     },
     {
+      "id": "hn-51010047",
+      "source": "hn",
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "url": "https://news.uga.edu/glowing-deer/",
+      "score": 47,
+      "comments": 10,
+      "author": "giuliomagnifico",
+      "tags": [],
+      "date": "2026-12-22T17:27:32+00:00"
+    },
+    {
       "id": "hn-51009951",
       "source": "hn",
       "title": "Claude Opus 5.6 requires data retention by default",
@@ -1408,6 +1666,19 @@
       "author": "notfried",
       "tags": [],
       "date": "2026-12-22T15:58:09+00:00"
+    },
+    {
+      "id": "qiita-e2dfd47085",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた",
+      "url": "https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "KyoyaNishida",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-23T00:55:51+09:00"
     },
     {
       "id": "hn-51007683",
@@ -1712,6 +1983,19 @@
         "Qiita"
       ],
       "date": "2026-12-22T13:14:28+09:00"
+    },
+    {
+      "id": "qiita-ccba34712c",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "Meraki DashboardのAI アシスタントに自宅ネットワークのトラブルシュートをさせてみた",
+      "url": "https://qiita.com/masoba/items/bce949c25b20a88a5b2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "masoba",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T13:12:03+09:00"
     },
     {
       "id": "hn-51001491",
@@ -2256,6 +2540,17 @@
       "author": "acossta",
       "tags": [],
       "date": "2026-12-21T15:50:02+00:00"
+    },
+    {
+      "id": "hn-50991550",
+      "source": "hn",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "score": 264,
+      "comments": 31,
+      "author": "abalashov",
+      "tags": [],
+      "date": "2026-12-21T14:59:51+00:00"
     },
     {
       "id": "hn-50991498",
@@ -4986,287 +5281,6 @@
       "date": "2026-12-18T14:58:53+09:00"
     },
     {
-      "id": "hn-50947421",
-      "source": "hn",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 622,
-      "comments": 164,
-      "author": "goodburb",
-      "tags": [],
-      "date": "2026-12-18T05:40:48+00:00"
-    },
-    {
-      "id": "hn-50947359",
-      "source": "hn",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "score": 213,
-      "comments": 98,
-      "author": "bigwhite",
-      "tags": [],
-      "date": "2026-12-18T05:30:04+00:00",
-      "severity": "critical"
-    },
-    {
-      "id": "hn-50947153",
-      "source": "hn",
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
-      "score": 789,
-      "comments": 264,
-      "author": "so-cal-schemer",
-      "tags": [],
-      "date": "2026-12-18T04:55:30+00:00"
-    },
-    {
-      "id": "qiita-ad03b70519",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Exastroでパラメータだけ差し替えて同じジョブを再実行する手順：設定値が変わってもジョブは作り直さない",
-      "url": "https://qiita.com/Exastro-community/items/85e7ce661d3954a606c7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Exastro-community",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-18T13:33:35+09:00"
-    },
-    {
-      "id": "hn-50946994",
-      "source": "hn",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "url": "https://www.gr.inc/releases/relic",
-      "score": 61,
-      "comments": 24,
-      "author": "Philpax",
-      "tags": [],
-      "date": "2026-12-18T04:32:10+00:00"
-    },
-    {
-      "id": "hn-50946561",
-      "source": "hn",
-      "title": "My first hardware project in Shenzhen",
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "score": 215,
-      "comments": 91,
-      "author": "meixg",
-      "tags": [],
-      "date": "2026-12-18T03:26:32+00:00"
-    },
-    {
-      "id": "hn-50946417",
-      "source": "hn",
-      "title": "Behind the Scenes with the World's Top Feather Detector",
-      "url": "https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective",
-      "score": 3,
-      "comments": 0,
-      "author": "bookofjoe",
-      "tags": [],
-      "date": "2026-12-18T03:06:32+00:00"
-    },
-    {
-      "id": "qiita-99cdf922f8",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "AI時代の開発に「自分」はいるのか",
-      "url": "https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "s_42",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-18T11:57:30+09:00"
-    },
-    {
-      "id": "hn-50946331",
-      "source": "hn",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "url": "https://arxiv.org/abs/2612.26424",
-      "score": 104,
-      "comments": 26,
-      "author": "matt_d",
-      "tags": [],
-      "date": "2026-12-18T02:53:49+00:00"
-    },
-    {
-      "id": "qiita-01e46baac0",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Microsoft Agent Framework のマルチエージェントデザインパターンを Copilot Studio でどこまで組めるか検証してみた",
-      "url": "https://qiita.com/katohiro_fi/items/498ddba770ccae513148?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "katohiro_fi",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-18T11:22:15+09:00"
-    },
-    {
-      "id": "hn-50945998",
-      "source": "hn",
-      "title": "Was It Picasso's Work? Is It Yours?",
-      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "score": 39,
-      "comments": 18,
-      "author": "shagie",
-      "tags": [],
-      "date": "2026-12-18T02:05:30+00:00"
-    },
-    {
-      "id": "hn-50945868",
-      "source": "hn",
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "url": "https://github.com/marcoarment/flame",
-      "score": 180,
-      "comments": 73,
-      "author": "josephduffy",
-      "tags": [],
-      "date": "2026-12-18T01:47:45+00:00"
-    },
-    {
-      "id": "qiita-69814fd2ea",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "競馬予測モデルを作ったけど、オッズが強すぎる。昔からこんなに当たってたのか、JRAの40年分を調べてみた",
-      "url": "https://qiita.com/KiNShiR/items/f924218f8d7de641f67d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "KiNShiR",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-18T10:42:15+09:00"
-    },
-    {
-      "id": "qiita-f6a2fc7ecf",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "ケツ叩きAI",
-      "url": "https://qiita.com/tobisako/items/8a196293cf13b6bfed42?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tobisako",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-18T10:33:54+09:00"
-    },
-    {
-      "id": "hn-50945279",
-      "source": "hn",
-      "title": "Mathocalypse Tracker",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "score": 160,
-      "comments": 120,
-      "author": "frozenseven",
-      "tags": [],
-      "date": "2026-12-18T00:33:39+00:00"
-    },
-    {
-      "id": "hn-50945268",
-      "source": "hn",
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "url": "https://www.pi.website/blog/pi1",
-      "score": 61,
-      "comments": 11,
-      "author": "juxtaposicion",
-      "tags": [],
-      "date": "2026-12-18T00:32:18+00:00"
-    },
-    {
-      "id": "hn-50945257",
-      "source": "hn",
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 309,
-      "comments": 116,
-      "author": "cauliflower99",
-      "tags": [],
-      "date": "2026-12-18T00:31:00+00:00"
-    },
-    {
-      "id": "hn-50944081",
-      "source": "hn",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "url": "https://github.com/FedNazar/KittenRed",
-      "score": 58,
-      "comments": 16,
-      "author": "FedNazar",
-      "tags": [],
-      "date": "2026-12-17T22:46:15+00:00"
-    },
-    {
-      "id": "hn-50944080",
-      "source": "hn",
-      "title": "Pangram Bounty Claimed",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "score": 232,
-      "comments": 174,
-      "author": "Philpax",
-      "tags": [],
-      "date": "2026-12-17T22:46:08+00:00"
-    },
-    {
-      "id": "hn-50944071",
-      "source": "hn",
-      "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
-      "url": "https://dotplane.ai/app",
-      "score": 6,
-      "comments": 0,
-      "author": "recp",
-      "tags": [],
-      "date": "2026-12-17T22:45:21+00:00"
-    },
-    {
-      "id": "hn-50943885",
-      "source": "hn",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "score": 16,
-      "comments": 1,
-      "author": "weidlingc",
-      "tags": [],
-      "date": "2026-12-17T22:30:17+00:00"
-    },
-    {
-      "id": "qiita-cb6b916143",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "ツムツムスコア上限エラーの原因を振り返る【32bit整数の上限】",
-      "url": "https://qiita.com/mizumu/items/ede402d5f595f61a943b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "mizumu",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-18T07:14:12+09:00"
-    },
-    {
-      "id": "qiita-30ee6eb3d0",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "ADK のツールを MCP サーバーに切り出す",
-      "url": "https://qiita.com/tkjaui/items/0c524bc6da18c35c2ef7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tkjaui",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-18T07:11:46+09:00"
-    },
-    {
-      "id": "qiita-8baf358230",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "家庭用タイトルのローンチで経験した、ネイティブアプリとは違う上流工程連携の記録",
-      "url": "https://qiita.com/CS-HK91/items/bac7cf7ae0c2e74a556a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "CS-HK91",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-18T07:08:50+09:00"
-    },
-    {
       "id": "ctf-5265534",
       "source": "project",
       "proj_category": "CTF",
@@ -5433,20 +5447,6 @@
         "Release"
       ],
       "date": "2026-05-19T15:39:49Z"
-    },
-    {
-      "id": "ghrel-Pennyw0rth_NetExec-289454548",
-      "source": "project",
-      "proj_category": "Tools",
-      "title": "NetExec v1.5.1 — v1.5.1",
-      "url": "https://github.com/Pennyw0rth/NetExec/releases/tag/v1.5.1",
-      "score": null,
-      "author": "NetExec",
-      "tags": [
-        "NetExec",
-        "Release"
-      ],
-      "date": "2026-02-23T14:52:17Z"
     },
     {
       "id": "ghrel-chroma-core_chroma-209726505",

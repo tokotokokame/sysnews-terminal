@@ -1,14 +1,146 @@
 {
-  "updated_at": "2026-12-23T21:05:20.150971+00:00",
+  "updated_at": "2026-12-24T01:40:30.385533+00:00",
   "count": 500,
   "items": [
     {
+      "id": "hn-51031390",
+      "source": "hn",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "score": 34,
+      "comments": 9,
+      "author": "nateb2022",
+      "tags": [],
+      "date": "2026-12-24T00:49:37+00:00"
+    },
+    {
+      "id": "hn-51030873",
+      "source": "hn",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "score": 153,
+      "comments": 88,
+      "author": "seizethecheese",
+      "tags": [],
+      "date": "2026-12-23T23:53:32+00:00"
+    },
+    {
+      "id": "hn-51030851",
+      "source": "hn",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "score": 73,
+      "comments": 28,
+      "author": "gmays",
+      "tags": [],
+      "date": "2026-12-23T23:51:07+00:00"
+    },
+    {
+      "id": "hn-51030446",
+      "source": "hn",
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "score": 65,
+      "comments": 32,
+      "author": "anigbrowl",
+      "tags": [],
+      "date": "2026-12-23T23:10:10+00:00"
+    },
+    {
+      "id": "hn-51030392",
+      "source": "hn",
+      "title": "Ono-Sendai Model 7",
+      "url": "https://runbeyondreality.com/",
+      "score": 25,
+      "comments": 12,
+      "author": "adrianhon",
+      "tags": [],
+      "date": "2026-12-23T23:06:06+00:00"
+    },
+    {
+      "id": "hn-51029680",
+      "source": "hn",
+      "title": "The Tragedy of WebRTC",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "score": 45,
+      "comments": 17,
+      "author": "Sean-Der",
+      "tags": [],
+      "date": "2026-12-23T22:12:22+00:00"
+    },
+    {
+      "id": "hn-51029408",
+      "source": "hn",
+      "title": "Ironies of Automation [pdf]",
+      "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "score": 42,
+      "comments": 6,
+      "author": "mavelikara",
+      "tags": [],
+      "date": "2026-12-23T21:53:41+00:00"
+    },
+    {
+      "id": "hn-51029028",
+      "source": "hn",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "score": 102,
+      "comments": 52,
+      "author": "pavel_lishin",
+      "tags": [],
+      "date": "2026-12-23T21:18:15+00:00"
+    },
+    {
+      "id": "hn-51028871",
+      "source": "hn",
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "score": 71,
+      "comments": 23,
+      "author": "PaulHoule",
+      "tags": [],
+      "date": "2026-12-23T21:04:41+00:00"
+    },
+    {
+      "id": "hn-51028780",
+      "source": "hn",
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "score": 138,
+      "comments": 11,
+      "author": "todsacerdoti",
+      "tags": [],
+      "date": "2026-12-23T20:57:30+00:00"
+    },
+    {
+      "id": "hn-51028661",
+      "source": "hn",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "score": 64,
+      "comments": 8,
+      "author": "csheehan10",
+      "tags": [],
+      "date": "2026-12-23T20:45:35+00:00"
+    },
+    {
+      "id": "hn-51028620",
+      "source": "hn",
+      "title": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "score": 48,
+      "comments": 19,
+      "author": "gmays",
+      "tags": [],
+      "date": "2026-12-23T20:41:53+00:00"
+    },
+    {
       "id": "hn-51028154",
       "source": "hn",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "score": 36,
-      "comments": 8,
+      "score": 132,
+      "comments": 33,
       "author": "hasheddan",
       "tags": [],
       "date": "2026-12-23T20:02:11+00:00"
@@ -18,8 +150,8 @@
       "source": "hn",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "score": 32,
-      "comments": 8,
+      "score": 112,
+      "comments": 61,
       "author": "rtam07",
       "tags": [],
       "date": "2026-12-23T19:56:25+00:00"
@@ -29,8 +161,8 @@
       "source": "hn",
       "title": "The Technobenedictine Way",
       "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-      "score": 16,
-      "comments": 3,
+      "score": 70,
+      "comments": 21,
       "author": "magoghm",
       "tags": [],
       "date": "2026-12-23T19:21:30+00:00"
@@ -40,8 +172,8 @@
       "source": "hn",
       "title": "What happened to SkyMall's IP addresses?",
       "url": "https://quin.fyi/posts/skymall.html",
-      "score": 74,
-      "comments": 19,
+      "score": 129,
+      "comments": 41,
       "author": "todsacerdoti",
       "tags": [],
       "date": "2026-12-23T17:58:39+00:00"
@@ -51,8 +183,8 @@
       "source": "hn",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 203,
-      "comments": 96,
+      "score": 343,
+      "comments": 163,
       "author": "hubraumhugo",
       "tags": [],
       "date": "2026-12-23T17:46:50+00:00"
@@ -62,8 +194,8 @@
       "source": "hn",
       "title": "Inference engineering for decision models",
       "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "score": 75,
-      "comments": 8,
+      "score": 100,
+      "comments": 11,
       "author": "philipkiely",
       "tags": [],
       "date": "2026-12-23T17:15:15+00:00"
@@ -73,8 +205,8 @@
       "source": "hn",
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "score": 624,
-      "comments": 101,
+      "score": 928,
+      "comments": 131,
       "author": "samwho",
       "tags": [],
       "date": "2026-12-23T17:13:48+00:00"
@@ -97,8 +229,8 @@
       "source": "hn",
       "title": "Beating optimized CUDA with ordinary Rust",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "score": 222,
-      "comments": 92,
+      "score": 299,
+      "comments": 121,
       "author": "solaarphunk",
       "tags": [],
       "date": "2026-12-23T16:29:20+00:00"
@@ -164,8 +296,8 @@
       "source": "hn",
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "url": "https://github.com/erfanzar/inferrex",
-      "score": 275,
-      "comments": 76,
+      "score": 299,
+      "comments": 90,
       "author": "erfanzar",
       "tags": [],
       "date": "2026-12-23T13:43:24+00:00"
@@ -344,8 +476,8 @@
       "source": "hn",
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 437,
-      "comments": 142,
+      "score": 481,
+      "comments": 167,
       "author": "ma2kx",
       "tags": [],
       "date": "2026-12-23T06:27:34+00:00"
@@ -794,6 +926,17 @@
       "date": "2026-12-22T15:58:09+00:00"
     },
     {
+      "id": "hn-51007683",
+      "source": "hn",
+      "title": "Deterministic GPU training and inference with integers instead of floats",
+      "url": "https://github.com/dj-haley/nocklayer",
+      "score": 13,
+      "comments": 2,
+      "author": "sumbry",
+      "tags": [],
+      "date": "2026-12-22T15:01:42+00:00"
+    },
+    {
       "id": "qiita-eeca0f375d",
       "source": "zennqiita",
       "sub_source": "Qiita",
@@ -1222,8 +1365,8 @@
       "source": "hn",
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "score": 19,
-      "comments": 13,
+      "score": 389,
+      "comments": 543,
       "author": "carnevalem",
       "tags": [],
       "date": "2026-12-22T00:22:44+00:00"
@@ -5107,156 +5250,6 @@
       "date": "2026-12-17T08:09:41+00:00"
     },
     {
-      "id": "qiita-752f5aaa6d",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "戦争アプリ作った【臺海衝突】",
-      "url": "https://qiita.com/yangon/items/dce8ec1e4ce00046413d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "yangon",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T17:07:01+09:00"
-    },
-    {
-      "id": "qiita-7ab6a14cf5",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
-      "url": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "oyashimi_c",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T16:29:48+09:00"
-    },
-    {
-      "id": "hn-50932152",
-      "source": "hn",
-      "title": "Bumbition – An alternative route to success in life",
-      "url": "https://www.noahpinion.blog/p/bumbition",
-      "score": 59,
-      "comments": 32,
-      "author": "ls65536",
-      "tags": [],
-      "date": "2026-12-17T07:21:02+00:00"
-    },
-    {
-      "id": "hn-50931992",
-      "source": "hn",
-      "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
-      "url": "https://apnews.com/article/palolo-worms-american-samoa-spawning-coral-reefs-f05c504c7380094f20bb56196aea64a4",
-      "score": 10,
-      "comments": 1,
-      "author": "1659447091",
-      "tags": [],
-      "date": "2026-12-17T07:04:24+00:00"
-    },
-    {
-      "id": "hn-50931799",
-      "source": "hn",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "score": 483,
-      "comments": 190,
-      "author": "nreece",
-      "tags": [],
-      "date": "2026-12-17T06:42:36+00:00"
-    },
-    {
-      "id": "hn-50931374",
-      "source": "hn",
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "score": 467,
-      "comments": 328,
-      "author": "standingpad",
-      "tags": [],
-      "date": "2026-12-17T05:55:27+00:00"
-    },
-    {
-      "id": "hn-50930817",
-      "source": "hn",
-      "title": "Unshredding the Epstein Files",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "score": 689,
-      "comments": 251,
-      "author": "dvrp",
-      "tags": [],
-      "date": "2026-12-17T04:44:07+00:00"
-    },
-    {
-      "id": "qiita-5a2104d97b",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】",
-      "url": "https://qiita.com/harunatotsuka/items/760b07f35c651071b52f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "harunatotsuka",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T11:59:04+09:00"
-    },
-    {
-      "id": "hn-50929378",
-      "source": "hn",
-      "title": "A woman buried in France 23k years ago carried Siberian DNA",
-      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-      "score": 79,
-      "comments": 23,
-      "author": "zeristor",
-      "tags": [],
-      "date": "2026-12-17T01:49:38+00:00"
-    },
-    {
-      "id": "hn-50928992",
-      "source": "hn",
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-      "score": 262,
-      "comments": 79,
-      "author": "wondersky",
-      "tags": [],
-      "date": "2026-12-17T01:12:08+00:00",
-      "severity": "high"
-    },
-    {
-      "id": "hn-50928980",
-      "source": "hn",
-      "title": "Disassembling a ThinkPad 220 from Japan",
-      "url": "https://justanotherelectronicsblog.com/?p=1331",
-      "score": 45,
-      "comments": 2,
-      "author": "red369",
-      "tags": [],
-      "date": "2026-12-17T01:11:05+00:00"
-    },
-    {
-      "id": "hn-50928555",
-      "source": "hn",
-      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-      "score": 130,
-      "comments": 61,
-      "author": "gnabgib",
-      "tags": [],
-      "date": "2026-12-17T00:35:08+00:00"
-    },
-    {
-      "id": "hn-50919927",
-      "source": "hn",
-      "title": "Finding Shakespeare in a Haystack",
-      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
-      "score": 64,
-      "comments": 3,
-      "author": "benbreen",
-      "tags": [],
-      "date": "2026-12-16T14:11:47+00:00"
-    },
-    {
       "id": "ctf-5265534",
       "source": "project",
       "proj_category": "CTF",
@@ -5532,17 +5525,17 @@
       "date": "Wed, 23 Dec 2026 04:22:47 GMT"
     },
     {
-      "id": "zenn-e3b1bf2c3f",
+      "id": "zenn-22174b04ce",
       "source": "zennqiita",
       "sub_source": "Zenn",
-      "title": "AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜",
-      "url": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
+      "title": "git worktree friendly なローカル開発環境を構築した話",
+      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
       "score": null,
-      "author": "mame",
+      "author": "aita",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 23 Dec 2026 01:00:07 GMT"
+      "date": "Wed, 23 Dec 2026 04:00:18 GMT"
     },
     {
       "id": "zenn-b3f451aec9",

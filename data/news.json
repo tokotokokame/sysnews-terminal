@@ -1,7 +1,108 @@
 {
-  "updated_at": "2026-12-26T14:41:38.486751+00:00",
+  "updated_at": "2026-12-26T19:16:55.618873+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-86cc410210",
+      "source": "zennqiita",
+      "sub_source": "Qiita",
+      "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす）",
+      "url": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": null,
+      "author": "twsnmp",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-27T04:09:04+09:00"
+    },
+    {
+      "id": "hn-51063954",
+      "source": "hn",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "score": 51,
+      "comments": 5,
+      "author": "acossta",
+      "tags": [],
+      "date": "2026-12-26T17:35:31+00:00"
+    },
+    {
+      "id": "hn-51063915",
+      "source": "hn",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "score": 36,
+      "comments": 7,
+      "author": "holdingunsteady",
+      "tags": [],
+      "date": "2026-12-26T17:32:50+00:00"
+    },
+    {
+      "id": "hn-51063338",
+      "source": "hn",
+      "title": "My blog does not have DNSSEC any more",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "score": 29,
+      "comments": 9,
+      "author": "ndr",
+      "tags": [],
+      "date": "2026-12-26T16:48:44+00:00"
+    },
+    {
+      "id": "hn-51062875",
+      "source": "hn",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 363,
+      "comments": 139,
+      "author": "ksec",
+      "tags": [],
+      "date": "2026-12-26T16:19:19+00:00"
+    },
+    {
+      "id": "hn-51062716",
+      "source": "hn",
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "score": 78,
+      "comments": 22,
+      "author": "dwm",
+      "tags": [],
+      "date": "2026-12-26T16:09:16+00:00"
+    },
+    {
+      "id": "hn-51062162",
+      "source": "hn",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "score": 334,
+      "comments": 144,
+      "author": "Betelbuddy",
+      "tags": [],
+      "date": "2026-12-26T15:33:02+00:00"
+    },
+    {
+      "id": "hn-51061657",
+      "source": "hn",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "score": 90,
+      "comments": 107,
+      "author": "JohnHammersley",
+      "tags": [],
+      "date": "2026-12-26T14:51:39+00:00"
+    },
+    {
+      "id": "hn-51061402",
+      "source": "hn",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "score": 85,
+      "comments": 47,
+      "author": "jequals5",
+      "tags": [],
+      "date": "2026-12-26T14:28:07+00:00"
+    },
     {
       "id": "hn-51061201",
       "source": "hn",
@@ -63,8 +164,8 @@
       "source": "hn",
       "title": "Simpler, Faster, Alternative to Nix",
       "url": "https://namios.dev/#",
-      "score": 94,
-      "comments": 42,
+      "score": 246,
+      "comments": 121,
       "author": "kunnbb",
       "tags": [],
       "date": "2026-12-26T13:08:10+00:00"
@@ -103,12 +204,23 @@
       "date": "2026-12-26T12:00:09+00:00"
     },
     {
+      "id": "hn-51059688",
+      "source": "hn",
+      "title": "Logic Theorist",
+      "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+      "score": 15,
+      "comments": 1,
+      "author": "nill0",
+      "tags": [],
+      "date": "2026-12-26T10:52:03+00:00"
+    },
+    {
       "id": "hn-51059526",
       "source": "hn",
       "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
       "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "score": 129,
-      "comments": 29,
+      "score": 191,
+      "comments": 52,
       "author": "tuct",
       "tags": [],
       "date": "2026-12-26T10:26:18+00:00"
@@ -123,6 +235,17 @@
       "author": "dankamongmen",
       "tags": [],
       "date": "2026-12-26T08:55:13+00:00"
+    },
+    {
+      "id": "hn-51058779",
+      "source": "hn",
+      "title": "Moonotype: A font that runs Lua",
+      "url": "https://moonotype.jross.dev/",
+      "score": 20,
+      "comments": 3,
+      "author": "namjh",
+      "tags": [],
+      "date": "2026-12-26T08:22:22+00:00"
     },
     {
       "id": "hn-51058181",
@@ -147,6 +270,17 @@
       "date": "2026-12-26T06:21:09+00:00"
     },
     {
+      "id": "hn-51057952",
+      "source": "hn",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "score": 60,
+      "comments": 0,
+      "author": "geox",
+      "tags": [],
+      "date": "2026-12-26T06:07:48+00:00"
+    },
+    {
       "id": "hn-51057654",
       "source": "hn",
       "title": "You Are Not Google",
@@ -167,19 +301,6 @@
       "author": "sean_pedersen",
       "tags": [],
       "date": "2026-12-26T02:35:56+00:00"
-    },
-    {
-      "id": "qiita-86cc410210",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす）",
-      "url": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "twsnmp",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-26T11:02:29+09:00"
     },
     {
       "id": "hn-51056331",
@@ -228,6 +349,17 @@
       "date": "2026-12-26T09:32:06+09:00"
     },
     {
+      "id": "hn-51055663",
+      "source": "hn",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "score": 79,
+      "comments": 3,
+      "author": "geox",
+      "tags": [],
+      "date": "2026-12-26T00:31:37+00:00"
+    },
+    {
       "id": "hn-51055600",
       "source": "hn",
       "title": "Bash is the only tool a coding agent needs",
@@ -272,15 +404,37 @@
       "date": "2026-12-25T22:34:07+00:00"
     },
     {
+      "id": "hn-51054650",
+      "source": "hn",
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+      "url": "https://arxiv.org/abs/1507.05724",
+      "score": 21,
+      "comments": 3,
+      "author": "Bluestein",
+      "tags": [],
+      "date": "2026-12-25T22:33:15+00:00"
+    },
+    {
       "id": "hn-51054158",
       "source": "hn",
       "title": "End of an Era",
       "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "score": 673,
-      "comments": 576,
+      "score": 865,
+      "comments": 730,
       "author": "czottmann",
       "tags": [],
       "date": "2026-12-25T21:29:57+00:00"
+    },
+    {
+      "id": "hn-51053815",
+      "source": "hn",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "score": 52,
+      "comments": 28,
+      "author": "theanonymousone",
+      "tags": [],
+      "date": "2026-12-25T20:55:43+00:00"
     },
     {
       "id": "hn-51053701",
@@ -338,6 +492,28 @@
       "date": "2026-12-25T19:50:33+00:00"
     },
     {
+      "id": "hn-51053076",
+      "source": "hn",
+      "title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "score": 38,
+      "comments": 15,
+      "author": "shaunatfe",
+      "tags": [],
+      "date": "2026-12-25T19:46:29+00:00"
+    },
+    {
+      "id": "hn-51052870",
+      "source": "hn",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "score": 33,
+      "comments": 9,
+      "author": "layer8",
+      "tags": [],
+      "date": "2026-12-25T19:23:56+00:00"
+    },
+    {
       "id": "hn-51052794",
       "source": "hn",
       "title": "Jev 1.16",
@@ -347,6 +523,17 @@
       "author": "solatic",
       "tags": [],
       "date": "2026-12-25T19:15:02+00:00"
+    },
+    {
+      "id": "hn-51052680",
+      "source": "hn",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "score": 22,
+      "comments": 2,
+      "author": "ejboy",
+      "tags": [],
+      "date": "2026-12-25T19:02:26+00:00"
     },
     {
       "id": "hn-51052555",
@@ -386,8 +573,8 @@
       "source": "hn",
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 1276,
-      "comments": 455,
+      "score": 1347,
+      "comments": 509,
       "author": "theanonymousone",
       "tags": [],
       "date": "2026-12-25T18:01:56+00:00"
@@ -1604,6 +1791,17 @@
         "Qiita"
       ],
       "date": "2026-12-24T11:59:58+09:00"
+    },
+    {
+      "id": "hn-51032454",
+      "source": "hn",
+      "title": "We Built the Saturn V",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "score": 8,
+      "comments": 2,
+      "author": "johnnyballgame",
+      "tags": [],
+      "date": "2026-12-24T02:53:05+00:00"
     },
     {
       "id": "hn-51032133",
@@ -5075,224 +5273,6 @@
       "date": "2026-12-20T02:16:33+00:00"
     },
     {
-      "id": "qiita-94fc53df59",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Lean 4を用いてMリーグ（麻雀）ルールを形式化したところ、考慮漏れを発見した",
-      "url": "https://qiita.com/shosy/items/dd68340ea6cc9a30afc6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "shosy",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T10:56:07+09:00"
-    },
-    {
-      "id": "hn-50972351",
-      "source": "hn",
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "score": 48,
-      "comments": 13,
-      "author": "rowanb",
-      "tags": [],
-      "date": "2026-12-20T01:22:26+00:00"
-    },
-    {
-      "id": "hn-50972208",
-      "source": "hn",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "score": 377,
-      "comments": 280,
-      "author": "aghuang",
-      "tags": [],
-      "date": "2026-12-20T00:59:15+00:00"
-    },
-    {
-      "id": "qiita-227ea59af1",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "OpenAI SDKのリトライ重複で料金が掛け算になる問題を、呼び出し予算で止める",
-      "url": "https://qiita.com/takumi_engineer/items/fb03a1bb528ec8771d3d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "takumi_engineer",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T09:00:17+09:00"
-    },
-    {
-      "id": "qiita-e52d2f7530",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "AXはDXの次ではない｜CWBJメンバーの「AXエバンジェリスト講座2026」受講記",
-      "url": "https://qiita.com/makinono/items/174f0e9e3d780c0dd692?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "makinono",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T07:57:48+09:00"
-    },
-    {
-      "id": "hn-50971192",
-      "source": "hn",
-      "title": "Fuck Dario Amodei",
-      "url": "https://fuckdarioamodei.com",
-      "score": 4,
-      "comments": 0,
-      "author": "denysvitali",
-      "tags": [],
-      "date": "2026-12-19T22:57:02+00:00"
-    },
-    {
-      "id": "qiita-2b60e1cb58",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "自作言語 Palanの紹介",
-      "url": "https://qiita.com/tosyama/items/562ae3ac590a9738e2fd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tosyama",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T07:55:52+09:00"
-    },
-    {
-      "id": "hn-50971112",
-      "source": "hn",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 876,
-      "comments": 398,
-      "author": "lukasschwab",
-      "tags": [],
-      "date": "2026-12-19T22:47:07+00:00"
-    },
-    {
-      "id": "hn-50970919",
-      "source": "hn",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "score": 31,
-      "comments": 8,
-      "author": "bpierre",
-      "tags": [],
-      "date": "2026-12-19T22:27:57+00:00"
-    },
-    {
-      "id": "qiita-2e783a696c",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "AWS EC2 Mac Instances の利用開始で躓いたこと",
-      "url": "https://qiita.com/tmatsu200/items/32d31078f932db87b54e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tmatsu200",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T07:10:19+09:00"
-    },
-    {
-      "id": "qiita-f5e891f852",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "AIは人間の感性を拡張できるのか？ ― AIと踊って、蒙古タンメンに負けた話",
-      "url": "https://qiita.com/rihoyasui/items/e5fb694cb3a8f1332df4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "rihoyasui",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T07:08:57+09:00"
-    },
-    {
-      "id": "qiita-9e635c426e",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "「売り切り型」から「運用型」へ。コンシューマーQA出身者がモバイルの現場で活かせる視点",
-      "url": "https://qiita.com/irom_qa/items/3372c3664e578a738eac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "irom_qa",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T07:08:10+09:00"
-    },
-    {
-      "id": "qiita-5f736b0c4b",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Copilot で業務の「効率」だけでなく「質」を上げられた、私の使い方と感謝を伝えたい",
-      "url": "https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "ikageso17g",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T07:08:03+09:00"
-    },
-    {
-      "id": "qiita-fa9628e7cf",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Linux環境の構築に携わった学び",
-      "url": "https://qiita.com/takaha99/items/1e988b8c1008ea4c544a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "takaha99",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T07:06:42+09:00"
-    },
-    {
-      "id": "qiita-f92b02667f",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "野良プロダクトエンジニアとして生きる",
-      "url": "https://qiita.com/s_satoh/items/e1716d65c93ec70e6498?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "s_satoh",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T07:05:38+09:00"
-    },
-    {
-      "id": "hn-50970088",
-      "source": "hn",
-      "title": "The Sword Polisher Who Chooses Not to Finish",
-      "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
-      "score": 31,
-      "comments": 4,
-      "author": "bookofjoe",
-      "tags": [],
-      "date": "2026-12-19T20:58:31+00:00"
-    },
-    {
-      "id": "hn-50969998",
-      "source": "hn",
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-      "score": 44,
-      "comments": 14,
-      "author": "dantyti",
-      "tags": [],
-      "date": "2026-12-19T20:49:45+00:00"
-    },
-    {
-      "id": "hn-50969462",
-      "source": "hn",
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "score": 97,
-      "comments": 8,
-      "author": "embedding-shape",
-      "tags": [],
-      "date": "2026-12-19T20:02:01+00:00"
-    },
-    {
       "id": "ctf-5265534",
       "source": "project",
       "proj_category": "CTF",
@@ -5567,19 +5547,6 @@
       "date": "Fri, 25 Dec 2026 05:23:37 GMT"
     },
     {
-      "id": "zenn-13dd9c4deb",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
-      "url": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
-      "score": null,
-      "author": "kazutoyo@TellerNovel",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 04:05:26 GMT"
-    },
-    {
       "id": "zenn-b0074d3e27",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5669,6 +5636,19 @@
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT"
+    },
+    {
+      "id": "zenn-640e5ebdde",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "コーディングエージェントとライブラリの進化",
+      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+      "score": null,
+      "author": "sisiodos",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 01:21:11 GMT"
     },
     {
       "id": "zenn-a2def926c0",

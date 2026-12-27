@@ -1,14 +1,47 @@
 {
-  "updated_at": "2026-12-26T22:56:07.712402+00:00",
+  "updated_at": "2026-12-27T02:18:07.763716+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "hn-51068653",
+      "source": "hn",
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "score": 27,
+      "comments": 4,
+      "author": "XCSme",
+      "tags": [],
+      "date": "2026-12-27T00:26:40+00:00"
+    },
+    {
+      "id": "hn-51068052",
+      "source": "hn",
+      "title": "The Art of the Holzhausen",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "score": 31,
+      "comments": 6,
+      "author": "flannery",
+      "tags": [],
+      "date": "2026-12-26T23:19:56+00:00"
+    },
+    {
+      "id": "hn-51067212",
+      "source": "hn",
+      "title": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "score": 88,
+      "comments": 56,
+      "author": "kepano",
+      "tags": [],
+      "date": "2026-12-26T21:54:54+00:00"
+    },
     {
       "id": "hn-51067022",
       "source": "hn",
       "title": "Reflections on Gandhi (1949)",
       "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-      "score": 12,
-      "comments": 0,
+      "score": 36,
+      "comments": 15,
       "author": "georgex7",
       "tags": [],
       "date": "2026-12-26T21:38:21+00:00"
@@ -16,10 +49,10 @@
     {
       "id": "hn-51066798",
       "source": "hn",
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
       "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "score": 68,
-      "comments": 13,
+      "score": 120,
+      "comments": 24,
       "author": "dguard",
       "tags": [],
       "date": "2026-12-26T21:18:28+00:00"
@@ -51,8 +84,8 @@
       "source": "hn",
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
       "url": "https://ukpirateradio.co.uk/",
-      "score": 90,
-      "comments": 18,
+      "score": 130,
+      "comments": 40,
       "author": "rdmuser",
       "tags": [],
       "date": "2026-12-26T20:44:20+00:00"
@@ -62,11 +95,22 @@
       "source": "hn",
       "title": "C/C++: Faster Than Light Compiler",
       "url": "https://rysana.com/ftlc",
-      "score": 54,
-      "comments": 40,
+      "score": 122,
+      "comments": 88,
       "author": "magoghm",
       "tags": [],
       "date": "2026-12-26T20:23:20+00:00"
+    },
+    {
+      "id": "hn-51065904",
+      "source": "hn",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "score": 4,
+      "comments": 0,
+      "author": "ndr",
+      "tags": [],
+      "date": "2026-12-26T20:01:22+00:00"
     },
     {
       "id": "qiita-86cc410210",
@@ -86,8 +130,8 @@
       "source": "hn",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "score": 123,
-      "comments": 45,
+      "score": 146,
+      "comments": 74,
       "author": "acossta",
       "tags": [],
       "date": "2026-12-26T17:35:31+00:00"
@@ -108,8 +152,8 @@
       "source": "hn",
       "title": "My blog does not have DNSSEC any more",
       "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "score": 65,
-      "comments": 33,
+      "score": 79,
+      "comments": 55,
       "author": "ndr",
       "tags": [],
       "date": "2026-12-26T16:48:44+00:00"
@@ -119,8 +163,8 @@
       "source": "hn",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 646,
-      "comments": 263,
+      "score": 797,
+      "comments": 334,
       "author": "ksec",
       "tags": [],
       "date": "2026-12-26T16:19:19+00:00"
@@ -165,8 +209,8 @@
       "source": "hn",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "score": 211,
-      "comments": 245,
+      "score": 278,
+      "comments": 322,
       "author": "JohnHammersley",
       "tags": [],
       "date": "2026-12-26T14:51:39+00:00"
@@ -243,8 +287,8 @@
       "source": "hn",
       "title": "Simpler, Faster, Alternative to Nix",
       "url": "https://namios.dev/#",
-      "score": 301,
-      "comments": 147,
+      "score": 326,
+      "comments": 170,
       "author": "kunnbb",
       "tags": [],
       "date": "2026-12-26T13:08:10+00:00"
@@ -333,8 +377,8 @@
       "source": "hn",
       "title": "Moonotype: A font that runs Lua",
       "url": "https://moonotype.jross.dev/",
-      "score": 67,
-      "comments": 15,
+      "score": 84,
+      "comments": 16,
       "author": "namjh",
       "tags": [],
       "date": "2026-12-26T08:22:22+00:00"
@@ -369,8 +413,8 @@
       "source": "hn",
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "score": 168,
-      "comments": 180,
+      "score": 186,
+      "comments": 198,
       "author": "surprisetalk",
       "tags": [],
       "date": "2026-12-26T06:21:09+00:00"
@@ -380,8 +424,8 @@
       "source": "hn",
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "score": 133,
-      "comments": 23,
+      "score": 173,
+      "comments": 44,
       "author": "geox",
       "tags": [],
       "date": "2026-12-26T06:07:48+00:00"
@@ -485,8 +529,8 @@
       "source": "hn",
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "score": 208,
-      "comments": 49,
+      "score": 258,
+      "comments": 60,
       "author": "geox",
       "tags": [],
       "date": "2026-12-26T00:31:37+00:00"
@@ -575,8 +619,8 @@
       "source": "hn",
       "title": "Roughly Here: Finds where you are from network delay alone",
       "url": "https://roughlyhere.com/",
-      "score": 166,
-      "comments": 78,
+      "score": 226,
+      "comments": 98,
       "author": "theanonymousone",
       "tags": [],
       "date": "2026-12-25T20:55:43+00:00"
@@ -652,8 +696,8 @@
       "source": "hn",
       "title": "CosyAI: Cooperative Self-Hosting",
       "url": "https://cosyai.org/cooperative-self-hosting/",
-      "score": 84,
-      "comments": 30,
+      "score": 120,
+      "comments": 35,
       "author": "layer8",
       "tags": [],
       "date": "2026-12-25T19:23:56+00:00"
@@ -674,8 +718,8 @@
       "source": "hn",
       "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
       "url": "https://github.com/bazelbuild/bazel/issues/32824",
-      "score": 98,
-      "comments": 16,
+      "score": 141,
+      "comments": 24,
       "author": "ejboy",
       "tags": [],
       "date": "2026-12-25T19:02:26+00:00"
@@ -1065,6 +1109,17 @@
       "author": "CTOSian",
       "tags": [],
       "date": "2026-12-25T09:12:35+00:00"
+    },
+    {
+      "id": "hn-51047491",
+      "source": "hn",
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "url": "https://ratspace.io/",
+      "score": 25,
+      "comments": 5,
+      "author": "orhunp",
+      "tags": [],
+      "date": "2026-12-25T08:42:21+00:00"
     },
     {
       "id": "qiita-7252d0e656",
@@ -1955,8 +2010,8 @@
       "source": "hn",
       "title": "We Built the Saturn V",
       "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-      "score": 87,
-      "comments": 23,
+      "score": 124,
+      "comments": 38,
       "author": "johnnyballgame",
       "tags": [],
       "date": "2026-12-24T02:53:05+00:00"
@@ -1971,6 +2026,17 @@
       "author": "frabjoused",
       "tags": [],
       "date": "2026-12-24T02:13:48+00:00"
+    },
+    {
+      "id": "hn-51032086",
+      "source": "hn",
+      "title": "Chia Amisola: There Are No Gardens on the Internet",
+      "url": "https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet",
+      "score": 4,
+      "comments": 0,
+      "author": "momentmaker",
+      "tags": [],
+      "date": "2026-12-24T02:10:35+00:00"
     },
     {
       "id": "qiita-b83b87a2a3",
@@ -2487,8 +2553,8 @@
       "source": "hn",
       "title": "Midnight in Hanoi",
       "url": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
-      "score": 15,
-      "comments": 0,
+      "score": 38,
+      "comments": 3,
       "author": "NaOH",
       "tags": [],
       "date": "2026-12-23T16:02:12+00:00"
@@ -5193,83 +5259,6 @@
       "date": "2026-12-20T10:44:11+00:00"
     },
     {
-      "id": "hn-50975293",
-      "source": "hn",
-      "title": "40C3 – Schedule Calendar",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "score": 249,
-      "comments": 48,
-      "author": "qwertox",
-      "tags": [],
-      "date": "2026-12-20T10:20:00+00:00"
-    },
-    {
-      "id": "qiita-9188216cf5",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解",
-      "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "Pulsar-K",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T18:56:45+09:00"
-    },
-    {
-      "id": "qiita-f9b60ff228",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "パワポも動画も作らない。検証メモからClaudeのArtifactsで勉強会の資料を作ってみた",
-      "url": "https://qiita.com/you_184/items/ab175b14063c01e94678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "you_184",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T18:31:29+09:00"
-    },
-    {
-      "id": "qiita-b3b716abf7",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "Power BIの「担当者が異動すると更新が止まる」問題をWorkspace Identityで解決したい",
-      "url": "https://qiita.com/k_maki/items/c9956e6ec42a3b26b91b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "k_maki",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T17:58:27+09:00"
-    },
-    {
-      "id": "qiita-f0abfbe1ca",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
-      "url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "tamura__246",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T17:43:02+09:00",
-      "severity": "high"
-    },
-    {
-      "id": "qiita-9463482f40",
-      "source": "zennqiita",
-      "sub_source": "Qiita",
-      "title": "【Oracle AI Database@マルチクラウド】3つの認定で比較したクラウドとの繋ぎ方",
-      "url": "https://qiita.com/KyoyaNishida/items/ba8cb9222d6af6dfed5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": null,
-      "author": "KyoyaNishida",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-20T16:57:42+09:00"
-    },
-    {
       "id": "ctf-5265534",
       "source": "project",
       "proj_category": "CTF",
@@ -5466,19 +5455,6 @@
       "date": "2023-05-23T17:06:23Z"
     },
     {
-      "id": "zenn-065693d9e9",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
-      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": null,
-      "author": "bun913（ぶんさんとお呼びください）",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 26 Dec 2026 08:05:24 GMT"
-    },
-    {
       "id": "zenn-69c6c60ba4",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5555,6 +5531,19 @@
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 05:23:37 GMT"
+    },
+    {
+      "id": "zenn-13dd9c4deb",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
+      "url": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
+      "score": null,
+      "author": "kazutoyo@TellerNovel",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 04:05:26 GMT"
     },
     {
       "id": "zenn-b0074d3e27",
@@ -5661,6 +5650,19 @@
       "date": "Thu, 24 Dec 2026 01:21:11 GMT"
     },
     {
+      "id": "zenn-a2def926c0",
+      "source": "zennqiita",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
+      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
+      "score": null,
+      "author": "yasuo.anahara",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 00:00:07 GMT"
+    },
+    {
       "id": "zenn-1ab71fbc84",
       "source": "zennqiita",
       "sub_source": "Zenn",
@@ -5711,19 +5713,6 @@
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 04:32:01 GMT"
-    },
-    {
-      "id": "zenn-f61fd9ae81",
-      "source": "zennqiita",
-      "sub_source": "Zenn",
-      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
-      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": null,
-      "author": "mpyw",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 22:56:18 GMT"
     },
     {
       "id": "edb-26c47de06a",
